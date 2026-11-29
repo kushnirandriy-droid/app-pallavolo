@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "aggiornato": "2026-11-29T18:42:15+01:00",
+ "aggiornato": "2026-11-30T00:21:24+01:00",
  "ultimo_giro_completo": "2026-11-29T18:42:15+01:00",
  "stagione": "2026/27",
  "societa_principale": {
@@ -16,44 +16,70 @@
     {
      "pos": 1,
      "squadra": "cr-pallavolo-telese",
-     "punti": 15,
-     "g": 5,
-     "v": 5,
+     "punti": 18,
+     "g": 6,
+     "v": 6,
      "p": 0,
-     "sf": 15,
-     "ss": 1,
-     "pf": 402,
-     "ps": 280,
+     "sf": 18,
+     "ss": 2,
+     "pf": 501,
+     "ps": 359,
      "pen": 0
     },
     {
      "pos": 2,
-     "squadra": "cr-virtus-caserta",
-     "punti": 14,
-     "g": 6,
-     "v": 5,
+     "squadra": "cr-volley4all-frattamaggiore",
+     "punti": 16,
+     "g": 7,
+     "v": 6,
      "p": 1,
-     "sf": 16,
-     "ss": 7,
-     "pf": 523,
-     "ps": 454,
+     "sf": 19,
+     "ss": 8,
+     "pf": 619,
+     "ps": 547,
      "pen": 0
     },
     {
      "pos": 3,
-     "squadra": "cr-volley4all-frattamaggiore",
-     "punti": 13,
-     "g": 6,
+     "squadra": "cr-virtus-caserta",
+     "punti": 14,
+     "g": 7,
      "v": 5,
-     "p": 1,
-     "sf": 16,
-     "ss": 8,
-     "pf": 544,
-     "ps": 495,
+     "p": 2,
+     "sf": 17,
+     "ss": 10,
+     "pf": 602,
+     "ps": 553,
      "pen": 0
     },
     {
      "pos": 4,
+     "squadra": "cr-vesuvio-volley",
+     "punti": 13,
+     "g": 6,
+     "v": 4,
+     "p": 2,
+     "sf": 14,
+     "ss": 9,
+     "pf": 523,
+     "ps": 447,
+     "pen": 0
+    },
+    {
+     "pos": 5,
+     "squadra": "cr-elisa-volley-pomigliano",
+     "punti": 13,
+     "g": 7,
+     "v": 4,
+     "p": 3,
+     "sf": 16,
+     "ss": 11,
+     "pf": 620,
+     "ps": 546,
+     "pen": 0
+    },
+    {
+     "pos": 6,
      "squadra": "cr-academy-volley-fiamma",
      "punti": 11,
      "g": 6,
@@ -63,32 +89,6 @@
      "ss": 10,
      "pf": 546,
      "ps": 506,
-     "pen": 0
-    },
-    {
-     "pos": 5,
-     "squadra": "cr-vesuvio-volley",
-     "punti": 10,
-     "g": 5,
-     "v": 3,
-     "p": 2,
-     "sf": 11,
-     "ss": 8,
-     "pf": 427,
-     "ps": 375,
-     "pen": 0
-    },
-    {
-     "pos": 6,
-     "squadra": "cr-elisa-volley-pomigliano",
-     "punti": 10,
-     "g": 6,
-     "v": 3,
-     "p": 3,
-     "sf": 13,
-     "ss": 10,
-     "pf": 520,
-     "ps": 468,
      "pen": 0
     },
     {
@@ -108,13 +108,13 @@
      "pos": 8,
      "squadra": "cr-asd-pallavolo-marigliano",
      "punti": 9,
-     "g": 6,
+     "g": 7,
      "v": 3,
-     "p": 3,
+     "p": 4,
      "sf": 12,
-     "ss": 11,
-     "pf": 489,
-     "ps": 492,
+     "ss": 14,
+     "pf": 545,
+     "ps": 567,
      "pen": 0
     },
     {
@@ -134,52 +134,52 @@
      "pos": 10,
      "squadra": "cr-carbat-matese",
      "punti": 7,
-     "g": 5,
+     "g": 6,
      "v": 2,
-     "p": 3,
+     "p": 4,
      "sf": 8,
-     "ss": 11,
-     "pf": 380,
-     "ps": 411,
+     "ss": 14,
+     "pf": 432,
+     "ps": 486,
      "pen": 0
     },
     {
      "pos": 11,
      "squadra": "cr-il-gladiatore",
      "punti": 4,
-     "g": 5,
+     "g": 6,
      "v": 1,
-     "p": 4,
-     "sf": 5,
-     "ss": 13,
-     "pf": 343,
-     "ps": 405,
+     "p": 5,
+     "sf": 6,
+     "ss": 16,
+     "pf": 421,
+     "ps": 505,
      "pen": 0
     },
     {
      "pos": 12,
      "squadra": "cr-belenergia",
-     "punti": 0,
-     "g": 5,
-     "v": 0,
+     "punti": 3,
+     "g": 6,
+     "v": 1,
      "p": 5,
-     "sf": 3,
+     "sf": 6,
      "ss": 15,
-     "pf": 360,
-     "ps": 441,
+     "pf": 435,
+     "ps": 497,
      "pen": 0
     },
     {
      "pos": 13,
      "squadra": "cr-fmf-volalto-snc",
      "punti": 0,
-     "g": 6,
+     "g": 7,
      "v": 0,
-     "p": 6,
-     "sf": 2,
-     "ss": 18,
-     "pf": 364,
-     "ps": 499,
+     "p": 7,
+     "sf": 3,
+     "ss": 21,
+     "pf": 436,
+     "ps": 595,
      "pen": 0
     }
    ],
@@ -4617,12 +4617,29 @@
    "casa": "cr-fmf-volalto-snc",
    "ospite": "cr-vesuvio-volley",
    "set": [
-    null,
-    null
+    1,
+    3
    ],
-   "parziali": [],
-   "stato": "da_disputare",
-   "stato_testo": "da disputare",
+   "parziali": [
+    [
+     25,
+     21
+    ],
+    [
+     13,
+     25
+    ],
+    [
+     19,
+     25
+    ],
+    [
+     15,
+     25
+    ]
+   ],
+   "stato": "disputata",
+   "stato_testo": "disputata",
    "golden_set": false,
    "arbitro": false,
    "palestra": "pal-palestra-se-einaudi-san-nicola-la-strada",
@@ -4637,12 +4654,25 @@
    "casa": "cr-volley4all-frattamaggiore",
    "ospite": "cr-carbat-matese",
    "set": [
-    null,
-    null
+    3,
+    0
    ],
-   "parziali": [],
-   "stato": "da_disputare",
-   "stato_testo": "da disputare",
+   "parziali": [
+    [
+     25,
+     10
+    ],
+    [
+     25,
+     22
+    ],
+    [
+     25,
+     20
+    ]
+   ],
+   "stato": "disputata",
+   "stato_testo": "disputata",
    "golden_set": false,
    "arbitro": false,
    "palestra": "pal-palestra-isis-g-filangieri-frattamaggiore",
@@ -4657,12 +4687,25 @@
    "casa": "cr-belenergia",
    "ospite": "cr-asd-pallavolo-marigliano",
    "set": [
-    null,
-    null
+    3,
+    0
    ],
-   "parziali": [],
-   "stato": "da_disputare",
-   "stato_testo": "da disputare",
+   "parziali": [
+    [
+     25,
+     20
+    ],
+    [
+     25,
+     15
+    ],
+    [
+     25,
+     21
+    ]
+   ],
+   "stato": "disputata",
+   "stato_testo": "disputata",
    "golden_set": false,
    "arbitro": false,
    "palestra": "pal-palestra-vittorio-alfieri-cicciano-cicciano",
@@ -4677,12 +4720,29 @@
    "casa": "cr-virtus-caserta",
    "ospite": "cr-pallavolo-telese",
    "set": [
-    null,
-    null
+    1,
+    3
    ],
-   "parziali": [],
-   "stato": "da_disputare",
-   "stato_testo": "da disputare",
+   "parziali": [
+    [
+     25,
+     22
+    ],
+    [
+     12,
+     25
+    ],
+    [
+     17,
+     25
+    ],
+    [
+     25,
+     27
+    ]
+   ],
+   "stato": "disputata",
+   "stato_testo": "disputata",
    "golden_set": false,
    "arbitro": false,
    "palestra": "pal-palestra-isis-a-manzoni-caserta",
@@ -4697,12 +4757,29 @@
    "casa": "cr-elisa-volley-pomigliano",
    "ospite": "cr-il-gladiatore",
    "set": [
-    null,
-    null
+    3,
+    1
    ],
-   "parziali": [],
-   "stato": "da_disputare",
-   "stato_testo": "da disputare",
+   "parziali": [
+    [
+     25,
+     27
+    ],
+    [
+     25,
+     16
+    ],
+    [
+     25,
+     14
+    ],
+    [
+     25,
+     21
+    ]
+   ],
+   "stato": "disputata",
+   "stato_testo": "disputata",
    "golden_set": false,
    "arbitro": false,
    "palestra": "pal-pala-falcone-pomigliano-d-arco",
