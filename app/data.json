@@ -1,7 +1,7 @@
 {
  "versione": 1,
- "aggiornato": "2026-11-30T05:23:04+01:00",
- "ultimo_giro_completo": "2026-11-30T05:23:04+01:00",
+ "aggiornato": "2026-11-30T16:55:58+01:00",
+ "ultimo_giro_completo": "2026-11-30T16:55:58+01:00",
  "stagione": "2026/27",
  "societa_principale": {
   "nome": "VIRTUS CASERTA",
@@ -6946,26 +6946,6 @@
    "url": "https://www.fipavcampania.it/mobile/risultati.asp?CampionatoId=92747&GaraId=131621147"
   },
   {
-   "id": "ce-131675180",
-   "campionato": "ce-94300",
-   "numero": 644,
-   "giornata": 8,
-   "data": "2027-01-26T18:00:00+01:00",
-   "casa": "ce-2970-hidros",
-   "ospite": "ce-3333-pallavolo-casaluce",
-   "set": [
-    null,
-    null
-   ],
-   "parziali": [],
-   "stato": "da_disputare",
-   "stato_testo": "da disputare",
-   "golden_set": false,
-   "arbitro": false,
-   "palestra": "pal-palestra-sms-pascoli-gricignano-di-aversa",
-   "url": null
-  },
-  {
    "id": "ce-131687754",
    "campionato": "ce-94865",
    "numero": 793,
@@ -7003,6 +6983,26 @@
    "golden_set": false,
    "arbitro": false,
    "palestra": "pal-palasport-sparanise-sparanise",
+   "url": null
+  },
+  {
+   "id": "ce-131675180",
+   "campionato": "ce-94300",
+   "numero": 644,
+   "giornata": 8,
+   "data": "2027-01-26T19:15:00+01:00",
+   "casa": "ce-2970-hidros",
+   "ospite": "ce-3333-pallavolo-casaluce",
+   "set": [
+    null,
+    null
+   ],
+   "parziali": [],
+   "stato": "da_disputare",
+   "stato_testo": "da disputare",
+   "golden_set": false,
+   "arbitro": false,
+   "palestra": "pal-palestra-sms-pascoli-gricignano-di-aversa",
    "url": null
   },
   {
