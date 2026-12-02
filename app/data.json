@@ -1,7 +1,7 @@
 {
  "versione": 1,
- "aggiornato": "2026-12-01T07:43:40+01:00",
- "ultimo_giro_completo": "2026-12-01T07:43:40+01:00",
+ "aggiornato": "2026-12-02T04:40:25+01:00",
+ "ultimo_giro_completo": "2026-12-02T04:40:25+01:00",
  "stagione": "2026/27",
  "societa_principale": {
   "nome": "VIRTUS CASERTA",
@@ -660,27 +660,27 @@
     {
      "pos": 1,
      "squadra": "ce-2970-hidros",
-     "punti": 9,
-     "g": 3,
-     "v": 3,
+     "punti": 12,
+     "g": 4,
+     "v": 4,
      "p": 0,
-     "sf": 9,
+     "sf": 12,
      "ss": 2,
-     "pf": 270,
-     "ps": 184,
+     "pf": 345,
+     "ps": 221,
      "pen": 0
     },
     {
      "pos": 2,
      "squadra": "ce-3815-ktc-volley-san-cipriano",
      "punti": 4,
-     "g": 2,
+     "g": 3,
      "v": 1,
-     "p": 1,
+     "p": 2,
      "sf": 5,
-     "ss": 4,
-     "pf": 196,
-     "ps": 200,
+     "ss": 7,
+     "pf": 233,
+     "ps": 275,
      "pen": 0
     },
     {
@@ -737,31 +737,18 @@
     {
      "pos": 1,
      "squadra": "ce-1315-italrobotvolalto-ic-p2000",
-     "punti": 6,
-     "g": 2,
-     "v": 2,
+     "punti": 9,
+     "g": 3,
+     "v": 3,
      "p": 0,
-     "sf": 6,
+     "sf": 9,
      "ss": 1,
-     "pf": 165,
-     "ps": 112,
+     "pf": 240,
+     "ps": 144,
      "pen": 0
     },
     {
      "pos": 2,
-     "squadra": "ce-5358-vcm",
-     "punti": 3,
-     "g": 1,
-     "v": 1,
-     "p": 0,
-     "sf": 3,
-     "ss": 0,
-     "pf": 75,
-     "ps": 54,
-     "pen": 0
-    },
-    {
-     "pos": 3,
      "squadra": "ce-5467-aquila-marcianise-bianca",
      "punti": 3,
      "g": 2,
@@ -774,7 +761,7 @@
      "pen": 0
     },
     {
-     "pos": 4,
+     "pos": 3,
      "squadra": "ce-4079-alp-normanna",
      "punti": 3,
      "g": 2,
@@ -784,6 +771,19 @@
      "ss": 4,
      "pf": 172,
      "ps": 163,
+     "pen": 0
+    },
+    {
+     "pos": 4,
+     "squadra": "ce-5358-vcm",
+     "punti": 3,
+     "g": 2,
+     "v": 1,
+     "p": 1,
+     "sf": 3,
+     "ss": 3,
+     "pf": 107,
+     "ps": 129,
      "pen": 0
     },
     {
@@ -813,6 +813,19 @@
    "classifica": [
     {
      "pos": 1,
+     "squadra": "ce-730-asd-sparanise-volley",
+     "punti": 9,
+     "g": 4,
+     "v": 3,
+     "p": 1,
+     "sf": 9,
+     "ss": 4,
+     "pf": 298,
+     "ps": 256,
+     "pen": 0
+    },
+    {
+     "pos": 2,
      "squadra": "ce-3705-new-volley-san-potito",
      "punti": 6,
      "g": 2,
@@ -825,29 +838,16 @@
      "pen": 0
     },
     {
-     "pos": 2,
-     "squadra": "ce-x-gladiatore-volley",
-     "punti": 6,
-     "g": 2,
-     "v": 2,
-     "p": 0,
-     "sf": 6,
-     "ss": 0,
-     "pf": 150,
-     "ps": 80,
-     "pen": 0
-    },
-    {
      "pos": 3,
-     "squadra": "ce-730-asd-sparanise-volley",
+     "squadra": "ce-x-gladiatore-volley",
      "punti": 6,
      "g": 3,
      "v": 2,
      "p": 1,
-     "sf": 6,
+     "sf": 7,
      "ss": 3,
-     "pf": 196,
-     "ps": 173,
+     "pf": 233,
+     "ps": 182,
      "pen": 0
     },
     {
@@ -1174,14 +1174,14 @@
     {
      "pos": 2,
      "squadra": "ce-4079-alpnormanna-aversa",
-     "punti": 5,
-     "g": 3,
-     "v": 2,
+     "punti": 8,
+     "g": 4,
+     "v": 3,
      "p": 1,
-     "sf": 6,
+     "sf": 9,
      "ss": 6,
-     "pf": 250,
-     "ps": 238,
+     "pf": 325,
+     "ps": 270,
      "pen": 0
     },
     {
@@ -1201,13 +1201,13 @@
      "pos": 4,
      "squadra": "ce-5150-virtus-caserta-academy",
      "punti": 0,
-     "g": 3,
+     "g": 4,
      "v": 0,
-     "p": 3,
+     "p": 4,
      "sf": 1,
-     "ss": 9,
-     "pf": 142,
-     "ps": 243,
+     "ss": 12,
+     "pf": 174,
+     "ps": 318,
      "pen": 0
     }
    ],
@@ -4794,12 +4794,29 @@
    "casa": "ce-730-asd-sparanise-volley",
    "ospite": "ce-x-gladiatore-volley",
    "set": [
-    null,
-    null
+    3,
+    1
    ],
-   "parziali": [],
-   "stato": "da_disputare",
-   "stato_testo": "da disputare Arbitro designato",
+   "parziali": [
+    [
+     25,
+     20
+    ],
+    [
+     25,
+     22
+    ],
+    [
+     27,
+     29
+    ],
+    [
+     25,
+     12
+    ]
+   ],
+   "stato": "altro",
+   "stato_testo": "risultato ufficioso",
    "golden_set": false,
    "arbitro": true,
    "palestra": "pal-palasport-sparanise-sparanise",
@@ -4814,12 +4831,25 @@
    "casa": "ce-2970-hidros",
    "ospite": "ce-3815-ktc-volley-san-cipriano",
    "set": [
-    null,
-    null
+    3,
+    0
    ],
-   "parziali": [],
-   "stato": "da_disputare",
-   "stato_testo": "da disputare Arbitro designato",
+   "parziali": [
+    [
+     25,
+     23
+    ],
+    [
+     25,
+     8
+    ],
+    [
+     25,
+     6
+    ]
+   ],
+   "stato": "altro",
+   "stato_testo": "risultato ufficioso",
    "golden_set": false,
    "arbitro": true,
    "palestra": "pal-palestra-sms-pascoli-gricignano-di-aversa",
@@ -4834,12 +4864,25 @@
    "casa": "ce-5358-vcm",
    "ospite": "ce-1315-italrobotvolalto-ic-p2000",
    "set": [
-    null,
-    null
+    0,
+    3
    ],
-   "parziali": [],
-   "stato": "da_disputare",
-   "stato_testo": "da disputare Arbitro designato",
+   "parziali": [
+    [
+     8,
+     25
+    ],
+    [
+     8,
+     25
+    ],
+    [
+     16,
+     25
+    ]
+   ],
+   "stato": "altro",
+   "stato_testo": "risultato ufficioso",
    "golden_set": false,
    "arbitro": true,
    "palestra": "pal-palestra-sms-a-moro-maddaloni",
@@ -4854,12 +4897,25 @@
    "casa": "ce-4079-alpnormanna-aversa",
    "ospite": "ce-5150-virtus-caserta-academy",
    "set": [
-    null,
-    null
+    3,
+    0
    ],
-   "parziali": [],
-   "stato": "da_disputare",
-   "stato_testo": "da disputare Arbitro designato",
+   "parziali": [
+    [
+     25,
+     10
+    ],
+    [
+     25,
+     10
+    ],
+    [
+     25,
+     12
+    ]
+   ],
+   "stato": "altro",
+   "stato_testo": "risultato ufficioso",
    "golden_set": false,
    "arbitro": true,
    "palestra": "pal-palestra-ist-comprensivo-a-de-curtis-aversa",
@@ -5179,9 +5235,9 @@
    ],
    "parziali": [],
    "stato": "da_disputare",
-   "stato_testo": "da disputare",
+   "stato_testo": "da disputare Arbitro designato",
    "golden_set": false,
-   "arbitro": false,
+   "arbitro": true,
    "palestra": "pal-palestra-lp-novelli-marcianise",
    "url": null
   },
@@ -5339,9 +5395,9 @@
    ],
    "parziali": [],
    "stato": "da_disputare",
-   "stato_testo": "da disputare",
+   "stato_testo": "da disputare Arbitro designato",
    "golden_set": false,
-   "arbitro": false,
+   "arbitro": true,
    "palestra": "pal-palestra-itcg-m-carafa-cerreto-sannita",
    "url": null
   },
