@@ -1,7 +1,7 @@
 {
  "versione": 1,
- "aggiornato": "2026-12-02T04:40:25+01:00",
- "ultimo_giro_completo": "2026-12-02T04:40:25+01:00",
+ "aggiornato": "2026-12-03T04:11:37+01:00",
+ "ultimo_giro_completo": "2026-12-03T04:11:37+01:00",
  "stagione": "2026/27",
  "societa_principale": {
   "nome": "VIRTUS CASERTA",
@@ -16,14 +16,14 @@
     {
      "pos": 1,
      "squadra": "cr-pallavolo-telese",
-     "punti": 18,
-     "g": 6,
-     "v": 6,
+     "punti": 21,
+     "g": 7,
+     "v": 7,
      "p": 0,
-     "sf": 18,
+     "sf": 21,
      "ss": 2,
-     "pf": 501,
-     "ps": 359,
+     "pf": 576,
+     "ps": 412,
      "pen": 0
     },
     {
@@ -121,13 +121,13 @@
      "pos": 9,
      "squadra": "cr-folgore-vairano",
      "punti": 8,
-     "g": 7,
+     "g": 8,
      "v": 3,
-     "p": 4,
+     "p": 5,
      "sf": 10,
-     "ss": 15,
-     "pf": 510,
-     "ps": 576,
+     "ss": 18,
+     "pf": 563,
+     "ps": 651,
      "pen": 0
     },
     {
@@ -390,14 +390,14 @@
     {
      "pos": 1,
      "squadra": "ce-x-volaltoic-pallavolo2000-a",
-     "punti": 6,
-     "g": 2,
-     "v": 2,
+     "punti": 9,
+     "g": 3,
+     "v": 3,
      "p": 0,
-     "sf": 6,
+     "sf": 9,
      "ss": 0,
-     "pf": 151,
-     "ps": 87,
+     "pf": 226,
+     "ps": 136,
      "pen": 0
     },
     {
@@ -417,13 +417,13 @@
      "pos": 3,
      "squadra": "ce-3705-new-volley-san-potito",
      "punti": 3,
-     "g": 2,
+     "g": 3,
      "v": 1,
-     "p": 1,
+     "p": 2,
      "sf": 3,
-     "ss": 3,
-     "pf": 124,
-     "ps": 104,
+     "ss": 6,
+     "pf": 173,
+     "ps": 179,
      "pen": 0
     },
     {
@@ -582,6 +582,19 @@
    "classifica": [
     {
      "pos": 1,
+     "squadra": "ce-725-mc-automotive-succivo",
+     "punti": 9,
+     "g": 4,
+     "v": 3,
+     "p": 1,
+     "sf": 9,
+     "ss": 3,
+     "pf": 283,
+     "ps": 218,
+     "pen": 0
+    },
+    {
+     "pos": 2,
      "squadra": "ce-5150-virtus-caserta",
      "punti": 6,
      "g": 2,
@@ -594,29 +607,16 @@
      "pen": 0
     },
     {
-     "pos": 2,
-     "squadra": "ce-725-mc-automotive-succivo",
-     "punti": 6,
-     "g": 3,
-     "v": 2,
-     "p": 1,
-     "sf": 6,
-     "ss": 3,
-     "pf": 208,
-     "ps": 177,
-     "pen": 0
-    },
-    {
      "pos": 3,
      "squadra": "ce-2624-amici-del-volley-macerata",
      "punti": 3,
-     "g": 1,
+     "g": 2,
      "v": 1,
-     "p": 0,
+     "p": 1,
      "sf": 3,
-     "ss": 0,
-     "pf": 79,
-     "ps": 53,
+     "ss": 3,
+     "pf": 120,
+     "ps": 128,
      "pen": 0
     },
     {
@@ -929,6 +929,19 @@
     },
     {
      "pos": 4,
+     "squadra": "ce-2970-hidros",
+     "punti": 4,
+     "g": 3,
+     "v": 1,
+     "p": 2,
+     "sf": 6,
+     "ss": 6,
+     "pf": 245,
+     "ps": 252,
+     "pen": 0
+    },
+    {
+     "pos": 5,
      "squadra": "ce-3812-virtus-aversa",
      "punti": 2,
      "g": 1,
@@ -941,7 +954,7 @@
      "pen": 0
     },
     {
-     "pos": 5,
+     "pos": 6,
      "squadra": "ce-1338-centro-volley",
      "punti": 2,
      "g": 2,
@@ -954,7 +967,7 @@
      "pen": 0
     },
     {
-     "pos": 6,
+     "pos": 7,
      "squadra": "ce-5358-vcm",
      "punti": 1,
      "g": 1,
@@ -967,29 +980,16 @@
      "pen": 0
     },
     {
-     "pos": 7,
-     "squadra": "ce-2970-hidros",
-     "punti": 1,
-     "g": 2,
-     "v": 0,
-     "p": 2,
-     "sf": 3,
-     "ss": 6,
-     "pf": 170,
-     "ps": 199,
-     "pen": 0
-    },
-    {
      "pos": 8,
      "squadra": "ce-5361-ldi-alvignano",
      "punti": 0,
-     "g": 2,
+     "g": 3,
      "v": 0,
-     "p": 2,
+     "p": 3,
      "sf": 0,
-     "ss": 6,
-     "pf": 78,
-     "ps": 150,
+     "ss": 9,
+     "pf": 131,
+     "ps": 225,
      "pen": 0
     }
    ],
@@ -1007,31 +1007,18 @@
     {
      "pos": 1,
      "squadra": "ce-x-pallavolo-calvi-risorta",
-     "punti": 4,
-     "g": 2,
-     "v": 1,
+     "punti": 7,
+     "g": 3,
+     "v": 2,
      "p": 1,
-     "sf": 5,
+     "sf": 8,
      "ss": 3,
-     "pf": 176,
-     "ps": 152,
+     "pf": 252,
+     "ps": 222,
      "pen": 0
     },
     {
      "pos": 2,
-     "squadra": "ce-729-volley-san-marco",
-     "punti": 3,
-     "g": 1,
-     "v": 1,
-     "p": 0,
-     "sf": 3,
-     "ss": 0,
-     "pf": 75,
-     "ps": 42,
-     "pen": 0
-    },
-    {
-     "pos": 3,
      "squadra": "ce-x-gladiatore-volley",
      "punti": 3,
      "g": 1,
@@ -1041,6 +1028,19 @@
      "ss": 1,
      "pf": 97,
      "ps": 85,
+     "pen": 0
+    },
+    {
+     "pos": 3,
+     "squadra": "ce-729-volley-san-marco",
+     "punti": 3,
+     "g": 2,
+     "v": 1,
+     "p": 1,
+     "sf": 3,
+     "ss": 3,
+     "pf": 145,
+     "ps": 118,
      "pen": 0
     },
     {
@@ -1097,14 +1097,14 @@
     {
      "pos": 1,
      "squadra": "ce-1589-volleytime-casagiove",
-     "punti": 6,
-     "g": 2,
-     "v": 2,
+     "punti": 9,
+     "g": 3,
+     "v": 3,
      "p": 0,
-     "sf": 6,
+     "sf": 9,
      "ss": 0,
-     "pf": 150,
-     "ps": 79,
+     "pf": 225,
+     "ps": 98,
      "pen": 0
     },
     {
@@ -1137,13 +1137,13 @@
      "pos": 4,
      "squadra": "ce-3438-dreamvolley-san-cipriano",
      "punti": 0,
-     "g": 3,
+     "g": 4,
      "v": 0,
-     "p": 3,
+     "p": 4,
      "sf": 1,
-     "ss": 9,
-     "pf": 151,
-     "ps": 254,
+     "ss": 12,
+     "pf": 170,
+     "ps": 329,
      "pen": 0
     }
    ],
@@ -3794,8 +3794,8 @@
      14
     ]
    ],
-   "stato": "altro",
-   "stato_testo": "risultato ufficioso",
+   "stato": "omologata",
+   "stato_testo": "gara omologata",
    "golden_set": false,
    "arbitro": true,
    "palestra": "pal-palestra-ic-mazzocchi-santa-maria-cv-santa-maria-capua-vetere-santa-maria-capua-vetere",
@@ -3864,8 +3864,8 @@
      25
     ]
    ],
-   "stato": "documenti_mancanti",
-   "stato_testo": "documenti gara mancanti",
+   "stato": "omologata",
+   "stato_testo": "gara omologata",
    "golden_set": false,
    "arbitro": true,
    "palestra": "pal-palestra-isis-a-manzoni-caserta",
@@ -3897,8 +3897,8 @@
      7
     ]
    ],
-   "stato": "documenti_mancanti",
-   "stato_testo": "documenti gara mancanti",
+   "stato": "omologata",
+   "stato_testo": "gara omologata",
    "golden_set": false,
    "arbitro": true,
    "palestra": "pal-palestra-isis-a-manzoni-caserta",
@@ -4144,8 +4144,8 @@
      25
     ]
    ],
-   "stato": "altro",
-   "stato_testo": "risultato ufficioso",
+   "stato": "omologata",
+   "stato_testo": "gara omologata",
    "golden_set": false,
    "arbitro": true,
    "palestra": "pal-palestra-se-einaudi-san-nicola-la-strada",
@@ -4177,8 +4177,8 @@
      25
     ]
    ],
-   "stato": "altro",
-   "stato_testo": "risultato ufficioso",
+   "stato": "omologata",
+   "stato_testo": "gara omologata",
    "golden_set": false,
    "arbitro": true,
    "palestra": "pal-ic-de-mare-plesso-starza-san-cipriano-daversa-san-cipriano-d-aversa-san-cipriano-d-aversa",
@@ -4214,8 +4214,8 @@
      26
     ]
    ],
-   "stato": "altro",
-   "stato_testo": "risultato ufficioso",
+   "stato": "omologata",
+   "stato_testo": "gara omologata",
    "golden_set": false,
    "arbitro": true,
    "palestra": "pal-palestra-sms-beethoven-casaluce",
@@ -4247,8 +4247,8 @@
      25
     ]
    ],
-   "stato": "altro",
-   "stato_testo": "risultato ufficioso",
+   "stato": "omologata",
+   "stato_testo": "gara omologata",
    "golden_set": false,
    "arbitro": true,
    "palestra": "pal-palestra-comunale-via-calvario-dragoni-dragoni",
@@ -4280,8 +4280,8 @@
      25
     ]
    ],
-   "stato": "altro",
-   "stato_testo": "risultato ufficioso",
+   "stato": "omologata",
+   "stato_testo": "gara omologata",
    "golden_set": false,
    "arbitro": true,
    "palestra": "pal-tendostruttura-matese-piedimonte-matese-piedimonte-matese",
@@ -4321,8 +4321,8 @@
      8
     ]
    ],
-   "stato": "altro",
-   "stato_testo": "risultato ufficioso",
+   "stato": "omologata",
+   "stato_testo": "gara omologata",
    "golden_set": false,
    "arbitro": true,
    "palestra": "pal-palestra-sms-parente-aversa",
@@ -4354,8 +4354,8 @@
      18
     ]
    ],
-   "stato": "altro",
-   "stato_testo": "risultato ufficioso",
+   "stato": "omologata",
+   "stato_testo": "gara omologata",
    "golden_set": false,
    "arbitro": true,
    "palestra": "pal-itc-terra-di-lavoro-caserta",
@@ -4387,8 +4387,8 @@
      18
     ]
    ],
-   "stato": "altro",
-   "stato_testo": "risultato ufficioso",
+   "stato": "omologata",
+   "stato_testo": "gara omologata",
    "golden_set": false,
    "arbitro": true,
    "palestra": "pal-palestra-se-matteotti-macerata-campania",
@@ -4420,8 +4420,8 @@
      25
     ]
    ],
-   "stato": "altro",
-   "stato_testo": "risultato ufficioso",
+   "stato": "omologata",
+   "stato_testo": "gara omologata",
    "golden_set": false,
    "arbitro": true,
    "palestra": "pal-palestra-ic-mazzocchi-santa-maria-cv-santa-maria-capua-vetere-santa-maria-capua-vetere",
@@ -4453,8 +4453,8 @@
      25
     ]
    ],
-   "stato": "altro",
-   "stato_testo": "risultato ufficioso",
+   "stato": "omologata",
+   "stato_testo": "gara omologata",
    "golden_set": false,
    "arbitro": true,
    "palestra": "pal-palestra-ic-mazzocchi-santa-maria-cv-santa-maria-capua-vetere-santa-maria-capua-vetere",
@@ -4527,8 +4527,8 @@
      11
     ]
    ],
-   "stato": "altro",
-   "stato_testo": "risultato ufficioso",
+   "stato": "omologata",
+   "stato_testo": "gara omologata",
    "golden_set": false,
    "arbitro": true,
    "palestra": "pal-palestra-isis-a-manzoni-caserta",
@@ -4560,8 +4560,8 @@
      25
     ]
    ],
-   "stato": "altro",
-   "stato_testo": "risultato ufficioso",
+   "stato": "omologata",
+   "stato_testo": "gara omologata",
    "golden_set": false,
    "arbitro": true,
    "palestra": "pal-palestra-isis-a-manzoni-caserta",
@@ -4601,8 +4601,8 @@
      11
     ]
    ],
-   "stato": "altro",
-   "stato_testo": "risultato ufficioso",
+   "stato": "omologata",
+   "stato_testo": "gara omologata",
    "golden_set": false,
    "arbitro": true,
    "palestra": "pal-tendostruttura-matese-piedimonte-matese-piedimonte-matese",
@@ -4930,12 +4930,25 @@
    "casa": "ce-725-mc-automotive-succivo",
    "ospite": "ce-2624-amici-del-volley-macerata",
    "set": [
-    null,
-    null
+    3,
+    0
    ],
-   "parziali": [],
-   "stato": "da_disputare",
-   "stato_testo": "da disputare Arbitro designato",
+   "parziali": [
+    [
+     25,
+     20
+    ],
+    [
+     25,
+     8
+    ],
+    [
+     25,
+     13
+    ]
+   ],
+   "stato": "altro",
+   "stato_testo": "risultato ufficioso",
    "golden_set": false,
    "arbitro": true,
    "palestra": "pal-palavolley-franco-papa-succivo",
@@ -4950,12 +4963,25 @@
    "casa": "cr-pallavolo-telese",
    "ospite": "cr-folgore-vairano",
    "set": [
-    null,
-    null
+    3,
+    0
    ],
-   "parziali": [],
-   "stato": "da_disputare",
-   "stato_testo": "da disputare",
+   "parziali": [
+    [
+     25,
+     19
+    ],
+    [
+     25,
+     20
+    ],
+    [
+     25,
+     14
+    ]
+   ],
+   "stato": "disputata",
+   "stato_testo": "disputata",
    "golden_set": false,
    "arbitro": false,
    "palestra": "pal-palazzetto-dello-sport-telese-terme",
@@ -5015,9 +5041,9 @@
    ],
    "parziali": [],
    "stato": "da_disputare",
-   "stato_testo": "da disputare Arbitro designato",
+   "stato_testo": "da disputare",
    "golden_set": false,
-   "arbitro": true,
+   "arbitro": false,
    "palestra": "pal-palestra-sm-cimarosa-aversa",
    "url": null
   },
@@ -5066,7 +5092,7 @@
    "campionato": "ce-94865",
    "numero": 776,
    "giornata": 1,
-   "data": "2026-12-05T17:30:00+01:00",
+   "data": "2026-12-05T18:30:00+01:00",
    "casa": "ce-4926-giiugliano-volley",
    "ospite": "ce-5150-virtus-caserta",
    "set": [
@@ -6638,7 +6664,7 @@
    "stato_testo": "da disputare",
    "golden_set": false,
    "arbitro": false,
-   "palestra": "pal-palestra-isis-a-manzoni-caserta",
+   "palestra": "pal-palestra-ic-mazzocchi-santa-maria-cv-santa-maria-capua-vetere-santa-maria-capua-vetere",
    "url": null
   },
   {
@@ -7018,7 +7044,7 @@
    "stato_testo": "da disputare",
    "golden_set": false,
    "arbitro": false,
-   "palestra": "pal-palestra-isis-a-manzoni-caserta",
+   "palestra": "pal-palestra-ic-mazzocchi-santa-maria-cv-santa-maria-capua-vetere-santa-maria-capua-vetere",
    "url": null
   },
   {
