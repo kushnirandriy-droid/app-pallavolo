@@ -1,7 +1,7 @@
 {
  "versione": 1,
- "aggiornato": "2026-12-05T13:39:41+01:00",
- "ultimo_giro_completo": "2026-12-05T13:39:41+01:00",
+ "aggiornato": "2026-12-05T21:56:26+01:00",
+ "ultimo_giro_completo": "2026-12-05T21:56:26+01:00",
  "stagione": "2026/27",
  "societa_principale": {
   "nome": "VIRTUS CASERTA",
@@ -197,14 +197,14 @@
     {
      "pos": 1,
      "squadra": "ce-3705-new-volley-san-potito",
-     "punti": 9,
-     "g": 3,
-     "v": 3,
+     "punti": 12,
+     "g": 4,
+     "v": 4,
      "p": 0,
-     "sf": 9,
+     "sf": 12,
      "ss": 0,
-     "pf": 225,
-     "ps": 123,
+     "pf": 300,
+     "ps": 178,
      "pen": 0
     },
     {
@@ -224,13 +224,13 @@
      "pos": 3,
      "squadra": "ce-3333-pallavolo-casaluce",
      "punti": 4,
-     "g": 3,
+     "g": 4,
      "v": 1,
-     "p": 2,
+     "p": 3,
      "sf": 5,
-     "ss": 6,
-     "pf": 216,
-     "ps": 214,
+     "ss": 9,
+     "pf": 271,
+     "ps": 289,
      "pen": 0
     },
     {
@@ -492,6 +492,32 @@
    "classifica": [
     {
      "pos": 1,
+     "squadra": "ce-5150-virtus-caserta",
+     "punti": 3,
+     "g": 1,
+     "v": 1,
+     "p": 0,
+     "sf": 3,
+     "ss": 0,
+     "pf": 75,
+     "ps": 54,
+     "pen": 0
+    },
+    {
+     "pos": 2,
+     "squadra": "ce-4926-giiugliano-volley",
+     "punti": 0,
+     "g": 1,
+     "v": 0,
+     "p": 1,
+     "sf": 0,
+     "ss": 3,
+     "pf": 54,
+     "ps": 75,
+     "pen": 0
+    },
+    {
+     "pos": 3,
      "squadra": "ce-x-asd-pallavolo-2000",
      "punti": 0,
      "g": 0,
@@ -504,34 +530,8 @@
      "pen": 0
     },
     {
-     "pos": 2,
-     "squadra": "ce-1658-cusano-altavilla",
-     "punti": 0,
-     "g": 0,
-     "v": 0,
-     "p": 0,
-     "sf": 0,
-     "ss": 0,
-     "pf": 0,
-     "ps": 0,
-     "pen": 0
-    },
-    {
-     "pos": 3,
-     "squadra": "ce-4926-giiugliano-volley",
-     "punti": 0,
-     "g": 0,
-     "v": 0,
-     "p": 0,
-     "sf": 0,
-     "ss": 0,
-     "pf": 0,
-     "ps": 0,
-     "pen": 0
-    },
-    {
      "pos": 4,
-     "squadra": "ce-5150-virtus-caserta",
+     "squadra": "ce-1658-cusano-altavilla",
      "punti": 0,
      "g": 0,
      "v": 0,
@@ -1286,7 +1286,7 @@
   },
   "ce-2970-hidros": {
    "nome": "HIDROS",
-   "societa": "HIDROS VOLLEY S.ARPINO A.S.D.",
+   "societa": "HIDROS VOLLEY A.S.D.",
    "societa_id": 2970,
    "virtus": false,
    "logo": "loghi/ce-2970.png"
@@ -5160,12 +5160,25 @@
    "casa": "ce-4926-giiugliano-volley",
    "ospite": "ce-5150-virtus-caserta",
    "set": [
-    null,
-    null
+    0,
+    3
    ],
-   "parziali": [],
-   "stato": "da_disputare",
-   "stato_testo": "da disputare Arbitro designato",
+   "parziali": [
+    [
+     21,
+     25
+    ],
+    [
+     13,
+     25
+    ],
+    [
+     20,
+     25
+    ]
+   ],
+   "stato": "altro",
+   "stato_testo": "risultato ufficioso",
    "golden_set": false,
    "arbitro": true,
    "palestra": "pal-palestra-i-c-gramsci-impastato-giugliano-in-campania",
