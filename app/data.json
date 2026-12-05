@@ -1,7 +1,7 @@
 {
  "versione": 1,
- "aggiornato": "2026-12-04T22:57:02+01:00",
- "ultimo_giro_completo": "2026-12-04T22:57:02+01:00",
+ "aggiornato": "2026-12-05T13:39:41+01:00",
+ "ultimo_giro_completo": "2026-12-05T13:39:41+01:00",
  "stagione": "2026/27",
  "societa_principale": {
   "nome": "VIRTUS CASERTA",
@@ -5192,26 +5192,6 @@
    "url": null
   },
   {
-   "id": "ce-131674328",
-   "campionato": "ce-94216",
-   "numero": 109,
-   "giornata": 4,
-   "data": "2026-12-06T11:00:00+01:00",
-   "casa": "ce-1589-volleytime-casagiove",
-   "ospite": "ce-5150-virtus-caserta",
-   "set": [
-    null,
-    null
-   ],
-   "parziali": [],
-   "stato": "da_disputare",
-   "stato_testo": "da disputare Arbitro designato",
-   "golden_set": false,
-   "arbitro": true,
-   "palestra": "pal-palestra-sms-pascoli-casagiove",
-   "url": null
-  },
-  {
    "id": "cr-131621112",
    "campionato": "cr-92747",
    "numero": 1046,
@@ -5752,26 +5732,6 @@
    "url": null
   },
   {
-   "id": "ce-131675297",
-   "campionato": "ce-94301",
-   "numero": 659,
-   "giornata": 5,
-   "data": "2026-12-17T19:00:00+01:00",
-   "casa": "ce-1315-italrobotvolalto-ic-p2000",
-   "ospite": "ce-5467-aquila-marcianise-bianca",
-   "set": [
-    null,
-    null
-   ],
-   "parziali": [],
-   "stato": "da_disputare",
-   "stato_testo": "da disputare",
-   "golden_set": false,
-   "arbitro": false,
-   "palestra": "pal-itc-terra-di-lavoro-caserta",
-   "url": null
-  },
-  {
    "id": "ce-131675316",
    "campionato": "ce-94302",
    "numero": 678,
@@ -6097,6 +6057,26 @@
    "numero": 411,
    "giornata": 6,
    "data": "2026-12-22T20:15:00+01:00",
+   "casa": "ce-1589-volleytime-casagiove",
+   "ospite": "ce-5150-virtus-caserta",
+   "set": [
+    null,
+    null
+   ],
+   "parziali": [],
+   "stato": "da_disputare",
+   "stato_testo": "da disputare",
+   "golden_set": false,
+   "arbitro": false,
+   "palestra": "pal-palestra-sms-pascoli-casagiove",
+   "url": null
+  },
+  {
+   "id": "ce-131674328",
+   "campionato": "ce-94216",
+   "numero": 109,
+   "giornata": 4,
+   "data": "2027-01-07T20:30:00+01:00",
    "casa": "ce-1589-volleytime-casagiove",
    "ospite": "ce-5150-virtus-caserta",
    "set": [
@@ -7112,6 +7092,26 @@
    "url": null
   },
   {
+   "id": "ce-131675297",
+   "campionato": "ce-94301",
+   "numero": 659,
+   "giornata": 5,
+   "data": "2027-01-26T19:00:00+01:00",
+   "casa": "ce-1315-italrobotvolalto-ic-p2000",
+   "ospite": "ce-5467-aquila-marcianise-bianca",
+   "set": [
+    null,
+    null
+   ],
+   "parziali": [],
+   "stato": "da_disputare",
+   "stato_testo": "da disputare",
+   "golden_set": false,
+   "arbitro": false,
+   "palestra": "pal-itc-terra-di-lavoro-caserta",
+   "url": null
+  },
+  {
    "id": "ce-131675322",
    "campionato": "ce-94302",
    "numero": 684,
@@ -7852,6 +7852,26 @@
    "url": null
   },
   {
+   "id": "ce-131675307",
+   "campionato": "ce-94301",
+   "numero": 669,
+   "giornata": 10,
+   "data": "2027-02-17T18:00:00+01:00",
+   "casa": "ce-5467-aquila-marcianise-bianca",
+   "ospite": "ce-1315-italrobotvolalto-ic-p2000",
+   "set": [
+    null,
+    null
+   ],
+   "parziali": [],
+   "stato": "da_disputare",
+   "stato_testo": "da disputare",
+   "golden_set": false,
+   "arbitro": false,
+   "palestra": "pal-palestra-lp-novelli-marcianise",
+   "url": null
+  },
+  {
    "id": "ce-131675185",
    "campionato": "ce-94300",
    "numero": 649,
@@ -7869,26 +7889,6 @@
    "golden_set": false,
    "arbitro": false,
    "palestra": "pal-ic-de-mare-plesso-starza-san-cipriano-daversa-san-cipriano-d-aversa-san-cipriano-d-aversa",
-   "url": null
-  },
-  {
-   "id": "ce-131675307",
-   "campionato": "ce-94301",
-   "numero": 669,
-   "giornata": 10,
-   "data": "2027-02-17T19:30:00+01:00",
-   "casa": "ce-5467-aquila-marcianise-bianca",
-   "ospite": "ce-1315-italrobotvolalto-ic-p2000",
-   "set": [
-    null,
-    null
-   ],
-   "parziali": [],
-   "stato": "da_disputare",
-   "stato_testo": "da disputare",
-   "golden_set": false,
-   "arbitro": false,
-   "palestra": "pal-palestra-lp-novelli-marcianise",
    "url": null
   },
   {
