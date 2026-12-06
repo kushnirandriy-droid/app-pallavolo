@@ -1,7 +1,7 @@
 {
  "versione": 1,
- "aggiornato": "2026-12-05T21:56:26+01:00",
- "ultimo_giro_completo": "2026-12-05T21:56:26+01:00",
+ "aggiornato": "2026-12-06T11:39:20+01:00",
+ "ultimo_giro_completo": "2026-12-06T11:39:20+01:00",
  "stagione": "2026/27",
  "societa_principale": {
   "nome": "VIRTUS CASERTA",
@@ -1032,6 +1032,19 @@
     },
     {
      "pos": 3,
+     "squadra": "ce-5150-virtus-caserta",
+     "punti": 5,
+     "g": 3,
+     "v": 2,
+     "p": 1,
+     "sf": 7,
+     "ss": 5,
+     "pf": 261,
+     "ps": 230,
+     "pen": 0
+    },
+    {
+     "pos": 4,
      "squadra": "ce-731-folgore-vairano",
      "punti": 3,
      "g": 2,
@@ -1044,7 +1057,7 @@
      "pen": 0
     },
     {
-     "pos": 4,
+     "pos": 5,
      "squadra": "ce-729-volley-san-marco",
      "punti": 3,
      "g": 3,
@@ -1057,29 +1070,16 @@
      "pen": 0
     },
     {
-     "pos": 5,
-     "squadra": "ce-5150-virtus-caserta",
-     "punti": 2,
-     "g": 2,
-     "v": 1,
-     "p": 1,
-     "sf": 4,
-     "ss": 5,
-     "pf": 186,
-     "ps": 196,
-     "pen": 0
-    },
-    {
      "pos": 6,
      "squadra": "ce-2624-amici-del-volley-macerata",
      "punti": 0,
-     "g": 2,
+     "g": 3,
      "v": 0,
-     "p": 2,
+     "p": 3,
      "sf": 1,
-     "ss": 6,
-     "pf": 134,
-     "ps": 175,
+     "ss": 9,
+     "pf": 168,
+     "ps": 250,
      "pen": 0
     }
    ],
@@ -5193,12 +5193,25 @@
    "casa": "ce-5150-virtus-caserta",
    "ospite": "ce-2624-amici-del-volley-macerata",
    "set": [
-    null,
-    null
+    3,
+    0
    ],
-   "parziali": [],
-   "stato": "da_disputare",
-   "stato_testo": "da disputare Arbitro designato",
+   "parziali": [
+    [
+     25,
+     10
+    ],
+    [
+     25,
+     10
+    ],
+    [
+     25,
+     14
+    ]
+   ],
+   "stato": "altro",
+   "stato_testo": "risultato ufficioso",
    "golden_set": false,
    "arbitro": true,
    "palestra": "pal-palestra-isis-a-manzoni-caserta",
