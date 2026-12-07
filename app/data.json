@@ -1,7 +1,7 @@
 {
  "versione": 1,
- "aggiornato": "2026-12-06T19:53:35+01:00",
- "ultimo_giro_completo": "2026-12-06T19:53:35+01:00",
+ "aggiornato": "2026-12-07T02:08:48+01:00",
+ "ultimo_giro_completo": "2026-12-07T02:08:48+01:00",
  "stagione": "2026/27",
  "societa_principale": {
   "nome": "VIRTUS CASERTA",
@@ -29,96 +29,109 @@
     {
      "pos": 2,
      "squadra": "cr-volley4all-frattamaggiore",
-     "punti": 16,
-     "g": 7,
-     "v": 6,
+     "punti": 19,
+     "g": 8,
+     "v": 7,
      "p": 1,
-     "sf": 19,
-     "ss": 8,
-     "pf": 619,
-     "ps": 547,
+     "sf": 22,
+     "ss": 9,
+     "pf": 707,
+     "ps": 624,
      "pen": 0
     },
     {
      "pos": 3,
      "squadra": "cr-virtus-caserta",
-     "punti": 14,
-     "g": 7,
-     "v": 5,
+     "punti": 16,
+     "g": 8,
+     "v": 6,
      "p": 2,
-     "sf": 17,
-     "ss": 10,
-     "pf": 602,
-     "ps": 553,
+     "sf": 20,
+     "ss": 12,
+     "pf": 714,
+     "ps": 659,
      "pen": 0
     },
     {
      "pos": 4,
      "squadra": "cr-vesuvio-volley",
-     "punti": 13,
-     "g": 6,
+     "punti": 14,
+     "g": 7,
      "v": 4,
-     "p": 2,
-     "sf": 14,
-     "ss": 9,
-     "pf": 523,
-     "ps": 447,
+     "p": 3,
+     "sf": 16,
+     "ss": 12,
+     "pf": 629,
+     "ps": 559,
      "pen": 0
     },
     {
      "pos": 5,
      "squadra": "cr-elisa-volley-pomigliano",
-     "punti": 13,
-     "g": 7,
+     "punti": 14,
+     "g": 8,
      "v": 4,
-     "p": 3,
-     "sf": 16,
-     "ss": 11,
-     "pf": 620,
-     "ps": 546,
+     "p": 4,
+     "sf": 18,
+     "ss": 14,
+     "pf": 721,
+     "ps": 650,
      "pen": 0
     },
     {
      "pos": 6,
-     "squadra": "cr-academy-volley-fiamma",
-     "punti": 11,
-     "g": 6,
+     "squadra": "cr-casapane-san-marco-volley",
+     "punti": 12,
+     "g": 7,
      "v": 4,
-     "p": 2,
-     "sf": 14,
-     "ss": 10,
-     "pf": 546,
-     "ps": 506,
+     "p": 3,
+     "sf": 15,
+     "ss": 12,
+     "pf": 555,
+     "ps": 558,
      "pen": 0
     },
     {
      "pos": 7,
-     "squadra": "cr-casapane-san-marco-volley",
-     "punti": 10,
-     "g": 6,
-     "v": 3,
+     "squadra": "cr-academy-volley-fiamma",
+     "punti": 11,
+     "g": 7,
+     "v": 4,
      "p": 3,
-     "sf": 12,
-     "ss": 10,
-     "pf": 451,
-     "ps": 457,
+     "sf": 15,
+     "ss": 13,
+     "pf": 623,
+     "ps": 594,
      "pen": 0
     },
     {
      "pos": 8,
      "squadra": "cr-asd-pallavolo-marigliano",
-     "punti": 9,
-     "g": 7,
+     "punti": 10,
+     "g": 8,
      "v": 3,
-     "p": 4,
-     "sf": 12,
-     "ss": 14,
-     "pf": 545,
-     "ps": 567,
+     "p": 5,
+     "sf": 14,
+     "ss": 17,
+     "pf": 632,
+     "ps": 663,
      "pen": 0
     },
     {
      "pos": 9,
+     "squadra": "cr-carbat-matese",
+     "punti": 9,
+     "g": 7,
+     "v": 3,
+     "p": 4,
+     "sf": 11,
+     "ss": 16,
+     "pf": 528,
+     "ps": 573,
+     "pen": 0
+    },
+    {
+     "pos": 10,
      "squadra": "cr-folgore-vairano",
      "punti": 8,
      "g": 8,
@@ -131,42 +144,29 @@
      "pen": 0
     },
     {
-     "pos": 10,
-     "squadra": "cr-carbat-matese",
-     "punti": 7,
-     "g": 6,
-     "v": 2,
-     "p": 4,
-     "sf": 8,
-     "ss": 14,
-     "pf": 432,
-     "ps": 486,
-     "pen": 0
-    },
-    {
      "pos": 11,
-     "squadra": "cr-il-gladiatore",
-     "punti": 4,
-     "g": 6,
-     "v": 1,
+     "squadra": "cr-belenergia",
+     "punti": 6,
+     "g": 7,
+     "v": 2,
      "p": 5,
-     "sf": 6,
+     "sf": 9,
      "ss": 16,
-     "pf": 421,
-     "ps": 505,
+     "pf": 533,
+     "ps": 575,
      "pen": 0
     },
     {
      "pos": 12,
-     "squadra": "cr-belenergia",
-     "punti": 3,
-     "g": 6,
+     "squadra": "cr-il-gladiatore",
+     "punti": 4,
+     "g": 7,
      "v": 1,
-     "p": 5,
-     "sf": 6,
-     "ss": 15,
-     "pf": 435,
-     "ps": 497,
+     "p": 6,
+     "sf": 7,
+     "ss": 19,
+     "pf": 499,
+     "ps": 603,
      "pen": 0
     },
     {
@@ -222,6 +222,19 @@
     },
     {
      "pos": 3,
+     "squadra": "ce-3438-dreamvolley-villa-literno",
+     "punti": 6,
+     "g": 4,
+     "v": 2,
+     "p": 2,
+     "sf": 8,
+     "ss": 9,
+     "pf": 346,
+     "ps": 354,
+     "pen": 0
+    },
+    {
+     "pos": 4,
      "squadra": "ce-3333-pallavolo-casaluce",
      "punti": 4,
      "g": 4,
@@ -231,19 +244,6 @@
      "ss": 9,
      "pf": 271,
      "ps": 289,
-     "pen": 0
-    },
-    {
-     "pos": 4,
-     "squadra": "ce-3438-dreamvolley-villa-literno",
-     "punti": 3,
-     "g": 3,
-     "v": 1,
-     "p": 2,
-     "sf": 5,
-     "ss": 8,
-     "pf": 250,
-     "ps": 286,
      "pen": 0
     },
     {
@@ -263,13 +263,13 @@
      "pos": 6,
      "squadra": "ce-1855-fmf-volalto-snc",
      "punti": 0,
-     "g": 3,
+     "g": 4,
      "v": 0,
-     "p": 3,
-     "sf": 0,
-     "ss": 9,
-     "pf": 137,
-     "ps": 225,
+     "p": 4,
+     "sf": 1,
+     "ss": 12,
+     "pf": 205,
+     "ps": 321,
      "pen": 0
     }
    ],
@@ -5226,12 +5226,33 @@
    "casa": "cr-carbat-matese",
    "ospite": "cr-asd-pallavolo-marigliano",
    "set": [
-    null,
-    null
+    3,
+    2
    ],
-   "parziali": [],
-   "stato": "da_disputare",
-   "stato_testo": "da disputare",
+   "parziali": [
+    [
+     15,
+     25
+    ],
+    [
+     25,
+     13
+    ],
+    [
+     25,
+     17
+    ],
+    [
+     16,
+     25
+    ],
+    [
+     15,
+     7
+    ]
+   ],
+   "stato": "disputata",
+   "stato_testo": "disputata",
    "golden_set": false,
    "arbitro": false,
    "palestra": "pal-palamatese-piedimonte-matese",
@@ -5246,12 +5267,29 @@
    "casa": "cr-academy-volley-fiamma",
    "ospite": "cr-volley4all-frattamaggiore",
    "set": [
-    null,
-    null
+    1,
+    3
    ],
-   "parziali": [],
-   "stato": "da_disputare",
-   "stato_testo": "da disputare",
+   "parziali": [
+    [
+     25,
+     13
+    ],
+    [
+     18,
+     25
+    ],
+    [
+     16,
+     25
+    ],
+    [
+     18,
+     25
+    ]
+   ],
+   "stato": "disputata",
+   "stato_testo": "disputata",
    "golden_set": false,
    "arbitro": false,
    "palestra": "pal-palestra-comunale-pittoni-torre-annunziata",
@@ -5266,12 +5304,33 @@
    "casa": "cr-casapane-san-marco-volley",
    "ospite": "cr-elisa-volley-pomigliano",
    "set": [
-    null,
-    null
+    3,
+    2
    ],
-   "parziali": [],
-   "stato": "da_disputare",
-   "stato_testo": "da disputare",
+   "parziali": [
+    [
+     21,
+     25
+    ],
+    [
+     26,
+     24
+    ],
+    [
+     25,
+     15
+    ],
+    [
+     17,
+     25
+    ],
+    [
+     15,
+     12
+    ]
+   ],
+   "stato": "disputata",
+   "stato_testo": "disputata",
    "golden_set": false,
    "arbitro": false,
    "palestra": "pal-palestra-itcg-v-bachelet-santa-maria-a-vico",
@@ -5286,12 +5345,29 @@
    "casa": "cr-il-gladiatore",
    "ospite": "cr-belenergia",
    "set": [
-    null,
-    null
+    1,
+    3
    ],
-   "parziali": [],
-   "stato": "da_disputare",
-   "stato_testo": "da disputare",
+   "parziali": [
+    [
+     16,
+     25
+    ],
+    [
+     14,
+     25
+    ],
+    [
+     25,
+     23
+    ],
+    [
+     23,
+     25
+    ]
+   ],
+   "stato": "disputata",
+   "stato_testo": "disputata",
    "golden_set": false,
    "arbitro": false,
    "palestra": "pal-palestra-ls-garofano-capua",
@@ -5306,12 +5382,33 @@
    "casa": "cr-vesuvio-volley",
    "ospite": "cr-virtus-caserta",
    "set": [
-    null,
-    null
+    2,
+    3
    ],
-   "parziali": [],
-   "stato": "da_disputare",
-   "stato_testo": "da disputare",
+   "parziali": [
+    [
+     30,
+     28
+    ],
+    [
+     22,
+     25
+    ],
+    [
+     25,
+     19
+    ],
+    [
+     21,
+     25
+    ],
+    [
+     8,
+     15
+    ]
+   ],
+   "stato": "disputata",
+   "stato_testo": "disputata",
    "golden_set": false,
    "arbitro": false,
    "palestra": "pal-palestra-liceo-s-s-filippo-brunelleschi-afragola",

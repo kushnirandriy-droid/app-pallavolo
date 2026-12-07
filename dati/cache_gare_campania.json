@@ -1586,16 +1586,37 @@
   }
  },
  "cr-131621109": {
-  "letto": "2026-12-06T19:53:59+01:00",
+  "letto": "2026-12-07T02:09:12+01:00",
   "set": [
-   null,
-   null
+   2,
+   3
   ],
   "dati": {
    "numero": 1043,
    "giornata": 8,
    "data": "2026-12-06T20:30:00+01:00",
-   "parziali": [],
+   "parziali": [
+    [
+     30,
+     28
+    ],
+    [
+     22,
+     25
+    ],
+    [
+     25,
+     19
+    ],
+    [
+     21,
+     25
+    ],
+    [
+     8,
+     15
+    ]
+   ],
    "palestra": {
     "nome": "PALESTRA LICEO S.S. FILIPPO BRUNELLESCHI",
     "citta": "AFRAGOLA",
@@ -1643,16 +1664,37 @@
   }
  },
  "cr-131621111": {
-  "letto": "2026-12-06T19:53:59+01:00",
+  "letto": "2026-12-07T02:09:12+01:00",
   "set": [
-   null,
-   null
+   3,
+   2
   ],
   "dati": {
    "numero": 1045,
    "giornata": 8,
    "data": "2026-12-06T18:30:00+01:00",
-   "parziali": [],
+   "parziali": [
+    [
+     21,
+     25
+    ],
+    [
+     26,
+     24
+    ],
+    [
+     25,
+     15
+    ],
+    [
+     17,
+     25
+    ],
+    [
+     15,
+     12
+    ]
+   ],
    "palestra": {
     "nome": "PALESTRA ITCG V.BACHELET",
     "citta": "SANTA MARIA A VICO",
@@ -1665,16 +1707,37 @@
   }
  },
  "cr-131621112": {
-  "letto": "2026-12-06T19:53:59+01:00",
+  "letto": "2026-12-07T02:09:12+01:00",
   "set": [
-   null,
-   null
+   3,
+   2
   ],
   "dati": {
    "numero": 1046,
    "giornata": 8,
    "data": "2026-12-06T18:00:00+01:00",
-   "parziali": [],
+   "parziali": [
+    [
+     15,
+     25
+    ],
+    [
+     25,
+     13
+    ],
+    [
+     25,
+     17
+    ],
+    [
+     16,
+     25
+    ],
+    [
+     15,
+     7
+    ]
+   ],
    "palestra": {
     "nome": "PALAMATESE",
     "citta": "PIEDIMONTE MATESE",
@@ -1687,16 +1750,33 @@
   }
  },
  "cr-131621113": {
-  "letto": "2026-12-06T19:53:59+01:00",
+  "letto": "2026-12-07T02:09:12+01:00",
   "set": [
-   null,
-   null
+   1,
+   3
   ],
   "dati": {
    "numero": 1047,
    "giornata": 8,
    "data": "2026-12-06T19:00:00+01:00",
-   "parziali": [],
+   "parziali": [
+    [
+     16,
+     25
+    ],
+    [
+     14,
+     25
+    ],
+    [
+     25,
+     23
+    ],
+    [
+     23,
+     25
+    ]
+   ],
    "palestra": {
     "nome": "PALESTRA LS GAROFANO",
     "citta": "CAPUA",
@@ -1709,16 +1789,33 @@
   }
  },
  "cr-131621114": {
-  "letto": "2026-12-06T19:53:59+01:00",
+  "letto": "2026-12-07T02:09:12+01:00",
   "set": [
-   null,
-   null
+   1,
+   3
   ],
   "dati": {
    "numero": 1048,
    "giornata": 8,
    "data": "2026-12-06T18:00:00+01:00",
-   "parziali": [],
+   "parziali": [
+    [
+     25,
+     13
+    ],
+    [
+     18,
+     25
+    ],
+    [
+     16,
+     25
+    ],
+    [
+     18,
+     25
+    ]
+   ],
    "palestra": {
     "nome": "PALESTRA COMUNALE PITTONI",
     "citta": "TORRE ANNUNZIATA",
