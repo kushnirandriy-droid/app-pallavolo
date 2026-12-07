@@ -1,7 +1,7 @@
 {
  "versione": 1,
- "aggiornato": "2026-12-07T11:06:37+01:00",
- "ultimo_giro_completo": "2026-12-07T11:06:37+01:00",
+ "aggiornato": "2026-12-08T00:47:59+01:00",
+ "ultimo_giro_completo": "2026-12-08T00:47:59+01:00",
  "stagione": "2026/27",
  "societa_principale": {
   "nome": "VIRTUS CASERTA",
@@ -1006,28 +1006,28 @@
    "classifica": [
     {
      "pos": 1,
-     "squadra": "ce-x-pallavolo-calvi-risorta",
-     "punti": 7,
+     "squadra": "ce-x-gladiatore-volley",
+     "punti": 8,
      "g": 3,
-     "v": 2,
-     "p": 1,
-     "sf": 8,
-     "ss": 3,
-     "pf": 252,
-     "ps": 222,
+     "v": 3,
+     "p": 0,
+     "sf": 9,
+     "ss": 4,
+     "pf": 292,
+     "ps": 271,
      "pen": 0
     },
     {
      "pos": 2,
-     "squadra": "ce-x-gladiatore-volley",
-     "punti": 6,
-     "g": 2,
+     "squadra": "ce-x-pallavolo-calvi-risorta",
+     "punti": 8,
+     "g": 4,
      "v": 2,
-     "p": 0,
-     "sf": 6,
-     "ss": 2,
-     "pf": 190,
-     "ps": 162,
+     "p": 2,
+     "sf": 10,
+     "ss": 6,
+     "pf": 361,
+     "ps": 324,
      "pen": 0
     },
     {
@@ -6470,7 +6470,7 @@
    "campionato": "ce-94228",
    "numero": 516,
    "giornata": 6,
-   "data": "2027-01-13T17:30:00+01:00",
+   "data": "2027-01-13T18:30:00+01:00",
    "casa": "ce-x-gladiatore-volley",
    "ospite": "ce-5150-virtus-caserta",
    "set": [
