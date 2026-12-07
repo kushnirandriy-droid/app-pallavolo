@@ -1,7 +1,7 @@
 {
  "versione": 1,
- "aggiornato": "2026-12-07T02:08:48+01:00",
- "ultimo_giro_completo": "2026-12-07T02:08:48+01:00",
+ "aggiornato": "2026-12-07T11:06:37+01:00",
+ "ultimo_giro_completo": "2026-12-07T11:06:37+01:00",
  "stagione": "2026/27",
  "societa_principale": {
   "nome": "VIRTUS CASERTA",
@@ -1813,15 +1813,6 @@
    "lat": 41.058931,
    "lon": 14.334797,
    "maps": "https://www.google.com/maps/search/?api=1&query=PALESTRA+SE+EINAUDI+VIA+EINAUDI+SAN+NICOLA+LA+STRADA+CE"
-  },
-  "pal-palestra-se-g-rodari-cesa": {
-   "nome": "PALESTRA SE \"G.RODARI\"",
-   "citta": "CESA",
-   "prov": "CE",
-   "via": "VIA CAMPOSTRINO, SNC",
-   "lat": null,
-   "lon": null,
-   "maps": "https://www.google.com/maps/search/?api=1&query=PALESTRA+SE+%22G.RODARI%22+VIA+CAMPOSTRINO%2C+SNC+CESA+CE"
   },
   "pal-palestra-se-matteotti-macerata-campania": {
    "nome": "PALESTRA SE MATTEOTTI",
@@ -5471,7 +5462,7 @@
    "stato_testo": "da disputare",
    "golden_set": false,
    "arbitro": false,
-   "palestra": "pal-palestra-se-g-rodari-cesa",
+   "palestra": "pal-palestra-sms-pascoli-gricignano-di-aversa",
    "url": null
   },
   {
