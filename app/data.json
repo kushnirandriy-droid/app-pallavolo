@@ -1,7 +1,7 @@
 {
  "versione": 1,
- "aggiornato": "2026-12-11T04:54:39+01:00",
- "ultimo_giro_completo": "2026-12-11T04:54:39+01:00",
+ "aggiornato": "2026-12-11T21:43:44+01:00",
+ "ultimo_giro_completo": "2026-12-11T21:43:44+01:00",
  "stagione": "2026/27",
  "societa_principale": {
   "nome": "VIRTUS CASERTA",
@@ -299,6 +299,19 @@
     },
     {
      "pos": 2,
+     "squadra": "ce-5150-virtus-caserta",
+     "punti": 6,
+     "g": 2,
+     "v": 2,
+     "p": 0,
+     "sf": 6,
+     "ss": 0,
+     "pf": 150,
+     "ps": 70,
+     "pen": 0
+    },
+    {
+     "pos": 3,
      "squadra": "ce-x-volaltoic-pallavolo2000-b",
      "punti": 4,
      "g": 3,
@@ -311,7 +324,7 @@
      "pen": 0
     },
     {
-     "pos": 3,
+     "pos": 4,
      "squadra": "ce-5358-vcm",
      "punti": 3,
      "g": 1,
@@ -321,19 +334,6 @@
      "ss": 0,
      "pf": 75,
      "ps": 9,
-     "pen": 0
-    },
-    {
-     "pos": 4,
-     "squadra": "ce-5150-virtus-caserta",
-     "punti": 3,
-     "g": 1,
-     "v": 1,
-     "p": 0,
-     "sf": 3,
-     "ss": 0,
-     "pf": 75,
-     "ps": 24,
      "pen": 0
     },
     {
@@ -353,13 +353,13 @@
      "pos": 6,
      "squadra": "ce-2970-hidros",
      "punti": 1,
-     "g": 1,
+     "g": 2,
      "v": 0,
-     "p": 1,
+     "p": 2,
      "sf": 2,
-     "ss": 3,
-     "pf": 83,
-     "ps": 109,
+     "ss": 6,
+     "pf": 129,
+     "ps": 184,
      "pen": 0
     },
     {
@@ -813,6 +813,19 @@
    "classifica": [
     {
      "pos": 1,
+     "squadra": "ce-3705-new-volley-san-potito",
+     "punti": 9,
+     "g": 3,
+     "v": 3,
+     "p": 0,
+     "sf": 9,
+     "ss": 0,
+     "pf": 225,
+     "ps": 82,
+     "pen": 0
+    },
+    {
+     "pos": 2,
      "squadra": "ce-730-asd-sparanise-volley",
      "punti": 9,
      "g": 4,
@@ -822,19 +835,6 @@
      "ss": 4,
      "pf": 298,
      "ps": 256,
-     "pen": 0
-    },
-    {
-     "pos": 2,
-     "squadra": "ce-3705-new-volley-san-potito",
-     "punti": 6,
-     "g": 2,
-     "v": 2,
-     "p": 0,
-     "sf": 6,
-     "ss": 0,
-     "pf": 150,
-     "ps": 61,
      "pen": 0
     },
     {
@@ -854,13 +854,13 @@
      "pos": 4,
      "squadra": "ce-5361-ldi-alvignano",
      "punti": 0,
-     "g": 2,
+     "g": 3,
      "v": 0,
-     "p": 2,
+     "p": 3,
      "sf": 0,
-     "ss": 6,
-     "pf": 114,
-     "ps": 150,
+     "ss": 9,
+     "pf": 135,
+     "ps": 225,
      "pen": 0
     },
     {
@@ -903,28 +903,28 @@
     },
     {
      "pos": 2,
-     "squadra": "ce-5467-aquila-volley-marcianise",
-     "punti": 7,
-     "g": 3,
+     "squadra": "ce-5150-virtus-caserta",
+     "punti": 9,
+     "g": 4,
      "v": 3,
-     "p": 0,
-     "sf": 9,
+     "p": 1,
+     "sf": 11,
      "ss": 5,
-     "pf": 295,
-     "ps": 270,
+     "pf": 337,
+     "ps": 300,
      "pen": 0
     },
     {
      "pos": 3,
-     "squadra": "ce-5150-virtus-caserta",
-     "punti": 6,
-     "g": 3,
-     "v": 2,
+     "squadra": "ce-5467-aquila-volley-marcianise",
+     "punti": 7,
+     "g": 4,
+     "v": 3,
      "p": 1,
-     "sf": 8,
-     "ss": 5,
-     "pf": 262,
-     "ps": 244,
+     "sf": 9,
+     "ss": 8,
+     "pf": 351,
+     "ps": 345,
      "pen": 0
     },
     {
@@ -5168,8 +5168,8 @@
      25
     ]
    ],
-   "stato": "documenti_mancanti",
-   "stato_testo": "documenti gara mancanti",
+   "stato": "altro",
+   "stato_testo": "risultato ufficioso",
    "golden_set": false,
    "arbitro": true,
    "palestra": "pal-palestra-i-c-gramsci-impastato-giugliano-in-campania",
@@ -5414,12 +5414,25 @@
    "casa": "ce-3705-new-volley-san-potito",
    "ospite": "ce-5361-ldi-alvignano",
    "set": [
-    null,
-    null
+    3,
+    0
    ],
-   "parziali": [],
-   "stato": "da_disputare",
-   "stato_testo": "da disputare Arbitro designato",
+   "parziali": [
+    [
+     25,
+     6
+    ],
+    [
+     25,
+     3
+    ],
+    [
+     25,
+     12
+    ]
+   ],
+   "stato": "altro",
+   "stato_testo": "risultato ufficioso",
    "golden_set": false,
    "arbitro": true,
    "palestra": "pal-tendostruttura-comunale-san-potito-sannitico",
@@ -5434,14 +5447,27 @@
    "casa": "ce-2970-hidros",
    "ospite": "ce-5150-virtus-caserta",
    "set": [
-    null,
-    null
+    0,
+    3
    ],
-   "parziali": [],
-   "stato": "da_disputare",
-   "stato_testo": "da disputare",
+   "parziali": [
+    [
+     9,
+     25
+    ],
+    [
+     20,
+     25
+    ],
+    [
+     17,
+     25
+    ]
+   ],
+   "stato": "altro",
+   "stato_testo": "risultato ufficioso",
    "golden_set": false,
-   "arbitro": false,
+   "arbitro": true,
    "palestra": "pal-palestra-sms-pascoli-gricignano-di-aversa",
    "url": null
   },
@@ -5454,12 +5480,25 @@
    "casa": "ce-5150-virtus-caserta",
    "ospite": "ce-5467-aquila-volley-marcianise",
    "set": [
-    null,
-    null
+    3,
+    0
    ],
-   "parziali": [],
-   "stato": "da_disputare",
-   "stato_testo": "da disputare Arbitro designato",
+   "parziali": [
+    [
+     25,
+     22
+    ],
+    [
+     25,
+     15
+    ],
+    [
+     25,
+     19
+    ]
+   ],
+   "stato": "altro",
+   "stato_testo": "risultato ufficioso",
    "golden_set": false,
    "arbitro": true,
    "palestra": "pal-palestra-ic-mazzocchi-santa-maria-cv-santa-maria-capua-vetere-santa-maria-capua-vetere",
@@ -5502,27 +5541,7 @@
    "stato_testo": "da disputare Arbitro designato",
    "golden_set": false,
    "arbitro": true,
-   "palestra": "pal-palestra-isis-a-manzoni-caserta",
-   "url": null
-  },
-  {
-   "id": "ce-131674701",
-   "campionato": "ce-94228",
-   "numero": 510,
-   "giornata": 4,
-   "data": "2026-12-13T10:30:00+01:00",
-   "casa": "ce-5150-virtus-caserta",
-   "ospite": "ce-731-folgore-vairano",
-   "set": [
-    null,
-    null
-   ],
-   "parziali": [],
-   "stato": "da_disputare",
-   "stato_testo": "da disputare Arbitro designato",
-   "golden_set": false,
-   "arbitro": true,
-   "palestra": "pal-palestra-isis-a-manzoni-caserta",
+   "palestra": "pal-palestra-ic-mazzocchi-santa-maria-cv-santa-maria-capua-vetere-santa-maria-capua-vetere",
    "url": null
   },
   {
@@ -5766,26 +5785,6 @@
    "url": null
   },
   {
-   "id": "ce-131675174",
-   "campionato": "ce-94300",
-   "numero": 638,
-   "giornata": 5,
-   "data": "2026-12-16T20:00:00+01:00",
-   "casa": "ce-3815-ktc-volley-san-cipriano",
-   "ospite": "ce-1342-normanni-veritas-aversa",
-   "set": [
-    null,
-    null
-   ],
-   "parziali": [],
-   "stato": "da_disputare",
-   "stato_testo": "da disputare Arbitro designato",
-   "golden_set": false,
-   "arbitro": true,
-   "palestra": "pal-palestra-ls-emilio-segre-san-cipriano-d-aversa",
-   "url": null
-  },
-  {
    "id": "ce-131675119",
    "campionato": "ce-94233",
    "numero": 613,
@@ -5863,6 +5862,26 @@
    "golden_set": false,
    "arbitro": true,
    "palestra": "pal-palestra-se-matteotti-macerata-campania",
+   "url": null
+  },
+  {
+   "id": "ce-131675174",
+   "campionato": "ce-94300",
+   "numero": 638,
+   "giornata": 5,
+   "data": "2026-12-18T20:00:00+01:00",
+   "casa": "ce-3815-ktc-volley-san-cipriano",
+   "ospite": "ce-1342-normanni-veritas-aversa",
+   "set": [
+    null,
+    null
+   ],
+   "parziali": [],
+   "stato": "da_disputare",
+   "stato_testo": "da disputare Arbitro designato",
+   "golden_set": false,
+   "arbitro": true,
+   "palestra": "pal-palestra-ls-emilio-segre-san-cipriano-d-aversa",
    "url": null
   },
   {
@@ -6263,6 +6282,26 @@
    "golden_set": false,
    "arbitro": false,
    "palestra": "pal-palestra-se-einaudi-san-nicola-la-strada",
+   "url": null
+  },
+  {
+   "id": "ce-131674701",
+   "campionato": "ce-94228",
+   "numero": 510,
+   "giornata": 4,
+   "data": "2027-01-10T10:30:00+01:00",
+   "casa": "ce-5150-virtus-caserta",
+   "ospite": "ce-731-folgore-vairano",
+   "set": [
+    null,
+    null
+   ],
+   "parziali": [],
+   "stato": "da_disputare",
+   "stato_testo": "da disputare Arbitro designato",
+   "golden_set": false,
+   "arbitro": true,
+   "palestra": "pal-palestra-isis-a-manzoni-caserta",
    "url": null
   },
   {
