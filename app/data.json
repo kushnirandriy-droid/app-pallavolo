@@ -1,7 +1,7 @@
 {
  "versione": 1,
- "aggiornato": "2026-12-11T21:43:44+01:00",
- "ultimo_giro_completo": "2026-12-11T21:43:44+01:00",
+ "aggiornato": "2026-12-12T11:46:54+01:00",
+ "ultimo_giro_completo": "2026-12-12T11:46:54+01:00",
  "stagione": "2026/27",
  "societa_principale": {
   "nome": "VIRTUS CASERTA",
@@ -41,6 +41,19 @@
     },
     {
      "pos": 3,
+     "squadra": "cr-vesuvio-volley",
+     "punti": 17,
+     "g": 8,
+     "v": 5,
+     "p": 3,
+     "sf": 19,
+     "ss": 13,
+     "pf": 728,
+     "ps": 621,
+     "pen": 0
+    },
+    {
+     "pos": 4,
      "squadra": "cr-virtus-caserta",
      "punti": 16,
      "g": 8,
@@ -50,19 +63,6 @@
      "ss": 12,
      "pf": 714,
      "ps": 659,
-     "pen": 0
-    },
-    {
-     "pos": 4,
-     "squadra": "cr-vesuvio-volley",
-     "punti": 14,
-     "g": 7,
-     "v": 4,
-     "p": 3,
-     "sf": 16,
-     "ss": 12,
-     "pf": 629,
-     "ps": 559,
      "pen": 0
     },
     {
@@ -134,13 +134,13 @@
      "pos": 10,
      "squadra": "cr-folgore-vairano",
      "punti": 8,
-     "g": 8,
+     "g": 9,
      "v": 3,
-     "p": 5,
-     "sf": 10,
-     "ss": 18,
-     "pf": 563,
-     "ps": 651,
+     "p": 6,
+     "sf": 11,
+     "ss": 21,
+     "pf": 625,
+     "ps": 750,
      "pen": 0
     },
     {
@@ -5513,12 +5513,29 @@
    "casa": "cr-folgore-vairano",
    "ospite": "cr-vesuvio-volley",
    "set": [
-    null,
-    null
+    1,
+    3
    ],
-   "parziali": [],
-   "stato": "da_disputare",
-   "stato_testo": "da disputare",
+   "parziali": [
+    [
+     26,
+     24
+    ],
+    [
+     4,
+     25
+    ],
+    [
+     17,
+     25
+    ],
+    [
+     15,
+     25
+    ]
+   ],
+   "stato": "disputata",
+   "stato_testo": "disputata",
    "golden_set": false,
    "arbitro": false,
    "palestra": "pal-palasport-walter-morelli-vairano-scalo-vairano-patenora",
