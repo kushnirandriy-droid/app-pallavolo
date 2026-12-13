@@ -1,7 +1,7 @@
 {
  "versione": 1,
- "aggiornato": "2026-12-13T03:25:20+01:00",
- "ultimo_giro_completo": "2026-12-13T03:25:20+01:00",
+ "aggiornato": "2026-12-13T17:27:04+01:00",
+ "ultimo_giro_completo": "2026-12-13T17:27:04+01:00",
  "stagione": "2026/27",
  "societa_principale": {
   "nome": "VIRTUS CASERTA",
@@ -5579,26 +5579,6 @@
    "url": null
   },
   {
-   "id": "ce-131687405",
-   "campionato": "ce-94865",
-   "numero": 781,
-   "giornata": 3,
-   "data": "2026-12-13T11:00:00+01:00",
-   "casa": "ce-1658-cusano-altavilla",
-   "ospite": "ce-5150-virtus-caserta",
-   "set": [
-    null,
-    null
-   ],
-   "parziali": [],
-   "stato": "da_disputare",
-   "stato_testo": "da disputare Arbitro designato",
-   "golden_set": false,
-   "arbitro": true,
-   "palestra": "pal-palestra-itcg-m-carafa-cerreto-sannita",
-   "url": null
-  },
-  {
    "id": "cr-131621120",
    "campionato": "cr-92747",
    "numero": 1054,
@@ -6039,6 +6019,26 @@
    "url": "https://www.fipavcampania.it/mobile/risultati.asp?CampionatoId=92747&GaraId=131621127"
   },
   {
+   "id": "cr-131621125",
+   "campionato": "cr-92747",
+   "numero": 1059,
+   "giornata": 10,
+   "data": "2026-12-20T17:45:00+01:00",
+   "casa": "cr-casapane-san-marco-volley",
+   "ospite": "cr-volley4all-frattamaggiore",
+   "set": [
+    null,
+    null
+   ],
+   "parziali": [],
+   "stato": "da_disputare",
+   "stato_testo": "da disputare",
+   "golden_set": false,
+   "arbitro": false,
+   "palestra": "pal-palestra-itcg-v-bachelet-santa-maria-a-vico",
+   "url": "https://www.fipavcampania.it/mobile/risultati.asp?CampionatoId=92747&GaraId=131621125"
+  },
+  {
    "id": "cr-131621122",
    "campionato": "cr-92747",
    "numero": 1056,
@@ -6099,31 +6099,11 @@
    "url": "https://www.fipavcampania.it/mobile/risultati.asp?CampionatoId=92747&GaraId=131621128"
   },
   {
-   "id": "cr-131621125",
-   "campionato": "cr-92747",
-   "numero": 1059,
-   "giornata": 10,
-   "data": "2026-12-20T18:30:00+01:00",
-   "casa": "cr-casapane-san-marco-volley",
-   "ospite": "cr-volley4all-frattamaggiore",
-   "set": [
-    null,
-    null
-   ],
-   "parziali": [],
-   "stato": "da_disputare",
-   "stato_testo": "da disputare",
-   "golden_set": false,
-   "arbitro": false,
-   "palestra": "pal-palestra-itcg-v-bachelet-santa-maria-a-vico",
-   "url": "https://www.fipavcampania.it/mobile/risultati.asp?CampionatoId=92747&GaraId=131621125"
-  },
-  {
    "id": "cr-131621124",
    "campionato": "cr-92747",
    "numero": 1058,
    "giornata": 10,
-   "data": "2026-12-20T20:30:00+01:00",
+   "data": "2026-12-21T21:00:00+01:00",
    "casa": "cr-vesuvio-volley",
    "ospite": "cr-elisa-volley-pomigliano",
    "set": [
@@ -6479,26 +6459,6 @@
    "url": null
   },
   {
-   "id": "ce-131687656",
-   "campionato": "ce-94865",
-   "numero": 787,
-   "giornata": 5,
-   "data": "2027-01-12T18:00:00+01:00",
-   "casa": "ce-1429-volley-sessa",
-   "ospite": "ce-5150-virtus-caserta",
-   "set": [
-    null,
-    null
-   ],
-   "parziali": [],
-   "stato": "da_disputare",
-   "stato_testo": "da disputare",
-   "golden_set": false,
-   "arbitro": false,
-   "palestra": "pal-palestra-sm-f-de-sanctis-sessa-a-sessa-aurunca",
-   "url": null
-  },
-  {
    "id": "ce-131675318",
    "campionato": "ce-94302",
    "numero": 680,
@@ -6716,6 +6676,26 @@
    "golden_set": false,
    "arbitro": false,
    "palestra": "pal-palestra-isis-a-manzoni-caserta",
+   "url": null
+  },
+  {
+   "id": "ce-131687656",
+   "campionato": "ce-94865",
+   "numero": 787,
+   "giornata": 5,
+   "data": "2027-01-17T11:30:00+01:00",
+   "casa": "ce-1429-volley-sessa",
+   "ospite": "ce-5150-virtus-caserta",
+   "set": [
+    null,
+    null
+   ],
+   "parziali": [],
+   "stato": "da_disputare",
+   "stato_testo": "da disputare",
+   "golden_set": false,
+   "arbitro": false,
+   "palestra": "pal-palestra-sm-f-de-sanctis-sessa-a-sessa-aurunca",
    "url": null
   },
   {
@@ -7097,6 +7077,26 @@
    "arbitro": false,
    "palestra": "pal-palasport-walter-morelli-vairano-scalo-vairano-patenora",
    "url": "https://www.fipavcampania.it/mobile/risultati.asp?CampionatoId=92747&GaraId=131621143"
+  },
+  {
+   "id": "ce-131687405",
+   "campionato": "ce-94865",
+   "numero": 781,
+   "giornata": 3,
+   "data": "2027-01-23T18:30:00+01:00",
+   "casa": "ce-1658-cusano-altavilla",
+   "ospite": "ce-5150-virtus-caserta",
+   "set": [
+    null,
+    null
+   ],
+   "parziali": [],
+   "stato": "da_disputare",
+   "stato_testo": "da disputare",
+   "golden_set": false,
+   "arbitro": false,
+   "palestra": "pal-palestra-itcg-m-carafa-cerreto-sannita",
+   "url": null
   },
   {
    "id": "ce-131674343",
