@@ -1,7 +1,7 @@
 {
  "versione": 1,
- "aggiornato": "2026-12-12T11:46:54+01:00",
- "ultimo_giro_completo": "2026-12-12T11:46:54+01:00",
+ "aggiornato": "2026-12-13T03:25:20+01:00",
+ "ultimo_giro_completo": "2026-12-13T03:25:20+01:00",
  "stagione": "2026/27",
  "societa_principale": {
   "nome": "VIRTUS CASERTA",
@@ -209,6 +209,19 @@
     },
     {
      "pos": 2,
+     "squadra": "ce-3438-dreamvolley-villa-literno",
+     "punti": 9,
+     "g": 5,
+     "v": 3,
+     "p": 2,
+     "sf": 11,
+     "ss": 10,
+     "pf": 442,
+     "ps": 437,
+     "pen": 0
+    },
+    {
+     "pos": 3,
      "squadra": "ce-1589-volleytime-casagiove",
      "punti": 8,
      "g": 3,
@@ -221,55 +234,42 @@
      "pen": 0
     },
     {
-     "pos": 3,
-     "squadra": "ce-3438-dreamvolley-villa-literno",
-     "punti": 6,
-     "g": 4,
-     "v": 2,
-     "p": 2,
-     "sf": 8,
-     "ss": 9,
-     "pf": 346,
-     "ps": 354,
-     "pen": 0
-    },
-    {
      "pos": 4,
      "squadra": "ce-3333-pallavolo-casaluce",
      "punti": 4,
-     "g": 4,
+     "g": 5,
      "v": 1,
-     "p": 3,
-     "sf": 5,
-     "ss": 9,
-     "pf": 271,
-     "ps": 289,
+     "p": 4,
+     "sf": 6,
+     "ss": 12,
+     "pf": 346,
+     "ps": 386,
      "pen": 0
     },
     {
      "pos": 5,
      "squadra": "ce-5150-virtus-caserta",
      "punti": 3,
-     "g": 3,
+     "g": 4,
      "v": 1,
-     "p": 2,
-     "sf": 3,
-     "ss": 6,
-     "pf": 160,
-     "ps": 209,
+     "p": 3,
+     "sf": 4,
+     "ss": 9,
+     "pf": 243,
+     "ps": 305,
      "pen": 0
     },
     {
      "pos": 6,
      "squadra": "ce-1855-fmf-volalto-snc",
-     "punti": 0,
-     "g": 4,
-     "v": 0,
+     "punti": 3,
+     "g": 5,
+     "v": 1,
      "p": 4,
-     "sf": 1,
-     "ss": 12,
-     "pf": 205,
-     "ps": 321,
+     "sf": 4,
+     "ss": 13,
+     "pf": 302,
+     "ps": 396,
      "pen": 0
     }
    ],
@@ -5550,12 +5550,29 @@
    "casa": "ce-5150-virtus-caserta",
    "ospite": "ce-3438-dreamvolley-villa-literno",
    "set": [
-    null,
-    null
+    1,
+    3
    ],
-   "parziali": [],
-   "stato": "da_disputare",
-   "stato_testo": "da disputare Arbitro designato",
+   "parziali": [
+    [
+     25,
+     21
+    ],
+    [
+     20,
+     25
+    ],
+    [
+     21,
+     25
+    ],
+    [
+     17,
+     25
+    ]
+   ],
+   "stato": "altro",
+   "stato_testo": "risultato ufficioso",
    "golden_set": false,
    "arbitro": true,
    "palestra": "pal-palestra-ic-mazzocchi-santa-maria-cv-santa-maria-capua-vetere-santa-maria-capua-vetere",
