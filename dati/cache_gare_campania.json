@@ -1828,16 +1828,29 @@
   }
  },
  "cr-131621115": {
-  "letto": "2026-12-13T03:25:44+01:00",
+  "letto": "2026-12-14T07:40:34+01:00",
   "set": [
-   null,
-   null
+   0,
+   3
   ],
   "dati": {
    "numero": 1049,
    "giornata": 9,
    "data": "2026-12-13T18:00:00+01:00",
-   "parziali": [],
+   "parziali": [
+    [
+     14,
+     25
+    ],
+    [
+     14,
+     25
+    ],
+    [
+     16,
+     25
+    ]
+   ],
    "palestra": {
     "nome": "PALESTRA SE EINAUDI",
     "citta": "SAN NICOLA LA STRADA",
@@ -1889,16 +1902,29 @@
   }
  },
  "cr-131621118": {
-  "letto": "2026-12-13T03:25:44+01:00",
+  "letto": "2026-12-14T07:40:34+01:00",
   "set": [
-   null,
-   null
+   0,
+   3
   ],
   "dati": {
    "numero": 1052,
    "giornata": 9,
    "data": "2026-12-13T18:00:00+01:00",
-   "parziali": [],
+   "parziali": [
+    [
+     16,
+     25
+    ],
+    [
+     17,
+     25
+    ],
+    [
+     23,
+     25
+    ]
+   ],
    "palestra": {
     "nome": "PALESTRA ISIS G. FILANGIERI",
     "citta": "FRATTAMAGGIORE",
@@ -1911,16 +1937,29 @@
   }
  },
  "cr-131621119": {
-  "letto": "2026-12-13T03:25:44+01:00",
+  "letto": "2026-12-14T07:40:34+01:00",
   "set": [
-   null,
-   null
+   3,
+   0
   ],
   "dati": {
    "numero": 1053,
    "giornata": 9,
    "data": "2026-12-13T21:00:00+01:00",
-   "parziali": [],
+   "parziali": [
+    [
+     25,
+     11
+    ],
+    [
+     25,
+     21
+    ],
+    [
+     25,
+     21
+    ]
+   ],
    "palestra": {
     "nome": "PALASPORT ELIA ALIPERTI MARIGLIANO",
     "citta": "MARIGLIANO",
@@ -1933,16 +1972,29 @@
   }
  },
  "cr-131621120": {
-  "letto": "2026-12-13T03:25:44+01:00",
+  "letto": "2026-12-14T07:40:34+01:00",
   "set": [
-   null,
-   null
+   3,
+   0
   ],
   "dati": {
    "numero": 1054,
    "giornata": 9,
    "data": "2026-12-13T17:30:00+01:00",
-   "parziali": [],
+   "parziali": [
+    [
+     26,
+     24
+    ],
+    [
+     25,
+     16
+    ],
+    [
+     25,
+     19
+    ]
+   ],
    "palestra": {
     "nome": "PALA FALCONE",
     "citta": "POMIGLIANO D'ARCO",
@@ -1955,16 +2007,29 @@
   }
  },
  "cr-131621121": {
-  "letto": "2026-12-13T03:25:44+01:00",
+  "letto": "2026-12-14T07:40:34+01:00",
   "set": [
-   null,
-   null
+   0,
+   3
   ],
   "dati": {
    "numero": 1055,
    "giornata": 9,
    "data": "2026-12-13T18:30:00+01:00",
-   "parziali": [],
+   "parziali": [
+    [
+     20,
+     25
+    ],
+    [
+     22,
+     25
+    ],
+    [
+     22,
+     25
+    ]
+   ],
    "palestra": {
     "nome": "PALESTRA VITTORIO ALFIERI",
     "citta": "CICCIANO CICCIANO",
