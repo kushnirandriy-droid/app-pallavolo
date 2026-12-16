@@ -1,7 +1,7 @@
 {
  "versione": 1,
- "aggiornato": "2026-12-16T11:09:59+01:00",
- "ultimo_giro_completo": "2026-12-16T11:09:59+01:00",
+ "aggiornato": "2026-12-16T20:59:32+01:00",
+ "ultimo_giro_completo": "2026-12-16T20:59:32+01:00",
  "stagione": "2026/27",
  "societa_principale": {
   "nome": "VIRTUS CASERTA",
@@ -416,27 +416,27 @@
     {
      "pos": 3,
      "squadra": "ce-3705-new-volley-san-potito",
-     "punti": 6,
-     "g": 4,
-     "v": 2,
+     "punti": 9,
+     "g": 5,
+     "v": 3,
      "p": 2,
-     "sf": 6,
+     "sf": 9,
      "ss": 6,
-     "pf": 248,
-     "ps": 231,
+     "pf": 324,
+     "ps": 283,
      "pen": 0
     },
     {
      "pos": 4,
      "squadra": "ce-2624-amici-del-volley-macerata",
      "punti": 3,
-     "g": 3,
+     "g": 4,
      "v": 1,
-     "p": 2,
+     "p": 3,
      "sf": 4,
-     "ss": 6,
-     "pf": 197,
-     "ps": 209,
+     "ss": 9,
+     "pf": 249,
+     "ps": 285,
      "pen": 0
     },
     {
@@ -506,27 +506,27 @@
     {
      "pos": 2,
      "squadra": "ce-4926-giiugliano-volley",
-     "punti": 0,
-     "g": 1,
-     "v": 0,
+     "punti": 3,
+     "g": 2,
+     "v": 1,
      "p": 1,
-     "sf": 0,
+     "sf": 3,
      "ss": 3,
-     "pf": 54,
-     "ps": 75,
+     "pf": 129,
+     "ps": 110,
      "pen": 0
     },
     {
      "pos": 3,
      "squadra": "ce-x-asd-pallavolo-2000",
      "punti": 0,
-     "g": 0,
+     "g": 1,
      "v": 0,
-     "p": 0,
+     "p": 1,
      "sf": 0,
-     "ss": 0,
-     "pf": 0,
-     "ps": 0,
+     "ss": 3,
+     "pf": 35,
+     "ps": 75,
      "pen": 0
     },
     {
@@ -672,6 +672,19 @@
     },
     {
      "pos": 2,
+     "squadra": "ce-3333-pallavolo-casaluce",
+     "punti": 5,
+     "g": 3,
+     "v": 2,
+     "p": 1,
+     "sf": 7,
+     "ss": 5,
+     "pf": 271,
+     "ps": 237,
+     "pen": 0
+    },
+    {
+     "pos": 3,
      "squadra": "ce-3815-ktc-volley-san-cipriano",
      "punti": 4,
      "g": 3,
@@ -684,7 +697,7 @@
      "pen": 0
     },
     {
-     "pos": 3,
+     "pos": 4,
      "squadra": "ce-1342-normanni-veritas-aversa",
      "punti": 3,
      "g": 2,
@@ -697,29 +710,16 @@
      "pen": 0
     },
     {
-     "pos": 4,
-     "squadra": "ce-3333-pallavolo-casaluce",
-     "punti": 2,
-     "g": 2,
-     "v": 1,
-     "p": 1,
-     "sf": 4,
-     "ss": 5,
-     "pf": 196,
-     "ps": 192,
-     "pen": 0
-    },
-    {
      "pos": 5,
      "squadra": "ce-3438-dreamvolley-san-cipriano",
      "punti": 0,
-     "g": 3,
+     "g": 4,
      "v": 0,
-     "p": 3,
+     "p": 4,
      "sf": 2,
-     "ss": 9,
-     "pf": 202,
-     "ps": 274,
+     "ss": 12,
+     "pf": 247,
+     "ps": 349,
      "pen": 0
     }
    ],
@@ -750,14 +750,14 @@
     {
      "pos": 2,
      "squadra": "ce-4079-alp-normanna",
-     "punti": 6,
-     "g": 3,
-     "v": 2,
+     "punti": 9,
+     "g": 4,
+     "v": 3,
      "p": 1,
-     "sf": 7,
+     "sf": 10,
      "ss": 5,
-     "pf": 267,
-     "ps": 225,
+     "pf": 342,
+     "ps": 261,
      "pen": 0
     },
     {
@@ -777,13 +777,13 @@
      "pos": 4,
      "squadra": "ce-5358-vcm",
      "punti": 4,
-     "g": 3,
+     "g": 4,
      "v": 1,
-     "p": 2,
+     "p": 3,
      "sf": 5,
-     "ss": 6,
-     "pf": 207,
-     "ps": 238,
+     "ss": 9,
+     "pf": 243,
+     "ps": 313,
      "pen": 0
     },
     {
@@ -853,27 +853,27 @@
     {
      "pos": 4,
      "squadra": "ce-5361-ldi-alvignano",
-     "punti": 0,
-     "g": 3,
-     "v": 0,
+     "punti": 3,
+     "g": 4,
+     "v": 1,
      "p": 3,
-     "sf": 0,
-     "ss": 9,
-     "pf": 135,
-     "ps": 225,
+     "sf": 3,
+     "ss": 10,
+     "pf": 232,
+     "ps": 297,
      "pen": 0
     },
     {
      "pos": 5,
      "squadra": "ce-4900-carbat-matese",
      "punti": 0,
-     "g": 3,
+     "g": 4,
      "v": 0,
-     "p": 3,
-     "sf": 0,
-     "ss": 9,
-     "pf": 79,
-     "ps": 225,
+     "p": 4,
+     "sf": 1,
+     "ss": 12,
+     "pf": 151,
+     "ps": 322,
      "pen": 0
     }
    ],
@@ -930,14 +930,14 @@
     {
      "pos": 4,
      "squadra": "ce-3812-virtus-aversa",
-     "punti": 5,
-     "g": 2,
-     "v": 2,
+     "punti": 8,
+     "g": 3,
+     "v": 3,
      "p": 0,
-     "sf": 6,
+     "sf": 9,
      "ss": 2,
-     "pf": 183,
-     "ps": 113,
+     "pf": 258,
+     "ps": 148,
      "pen": 0
     },
     {
@@ -970,13 +970,13 @@
      "pos": 7,
      "squadra": "ce-1338-centro-volley",
      "punti": 3,
-     "g": 3,
+     "g": 4,
      "v": 1,
-     "p": 2,
+     "p": 3,
      "sf": 5,
-     "ss": 8,
-     "pf": 246,
-     "ps": 279,
+     "ss": 11,
+     "pf": 281,
+     "ps": 354,
      "pen": 0
     },
     {
@@ -1008,17 +1008,30 @@
      "pos": 1,
      "squadra": "ce-x-gladiatore-volley",
      "punti": 11,
-     "g": 4,
+     "g": 5,
      "v": 4,
-     "p": 0,
-     "sf": 12,
-     "ss": 5,
-     "pf": 388,
-     "ps": 359,
+     "p": 1,
+     "sf": 13,
+     "ss": 8,
+     "pf": 463,
+     "ps": 454,
      "pen": 0
     },
     {
      "pos": 2,
+     "squadra": "ce-729-volley-san-marco",
+     "punti": 8,
+     "g": 5,
+     "v": 3,
+     "p": 2,
+     "sf": 10,
+     "ss": 8,
+     "pf": 382,
+     "ps": 371,
+     "pen": 0
+    },
+    {
+     "pos": 3,
      "squadra": "ce-x-pallavolo-calvi-risorta",
      "punti": 8,
      "g": 4,
@@ -1031,33 +1044,33 @@
      "pen": 0
     },
     {
-     "pos": 3,
-     "squadra": "ce-5150-virtus-caserta",
-     "punti": 5,
-     "g": 3,
-     "v": 2,
-     "p": 1,
-     "sf": 7,
-     "ss": 5,
-     "pf": 261,
-     "ps": 230,
-     "pen": 0
-    },
-    {
      "pos": 4,
-     "squadra": "ce-729-volley-san-marco",
+     "squadra": "ce-5150-virtus-caserta",
      "punti": 5,
      "g": 4,
      "v": 2,
      "p": 2,
      "sf": 7,
      "ss": 8,
-     "pf": 307,
-     "ps": 312,
+     "pf": 320,
+     "ps": 305,
      "pen": 0
     },
     {
      "pos": 5,
+     "squadra": "ce-2624-amici-del-volley-macerata",
+     "punti": 4,
+     "g": 5,
+     "v": 1,
+     "p": 4,
+     "sf": 6,
+     "ss": 13,
+     "pf": 364,
+     "ps": 410,
+     "pen": 0
+    },
+    {
+     "pos": 6,
      "squadra": "ce-731-folgore-vairano",
      "punti": 3,
      "g": 3,
@@ -1067,19 +1080,6 @@
      "ss": 7,
      "pf": 228,
      "ps": 254,
-     "pen": 0
-    },
-    {
-     "pos": 6,
-     "squadra": "ce-2624-amici-del-volley-macerata",
-     "punti": 1,
-     "g": 4,
-     "v": 0,
-     "p": 4,
-     "sf": 3,
-     "ss": 12,
-     "pf": 269,
-     "ps": 335,
      "pen": 0
     }
    ],
@@ -5168,8 +5168,8 @@
      25
     ]
    ],
-   "stato": "altro",
-   "stato_testo": "risultato ufficioso",
+   "stato": "omologata",
+   "stato_testo": "gara omologata",
    "golden_set": false,
    "arbitro": true,
    "palestra": "pal-palestra-i-c-gramsci-impastato-giugliano-in-campania",
@@ -5431,8 +5431,8 @@
      12
     ]
    ],
-   "stato": "altro",
-   "stato_testo": "risultato ufficioso",
+   "stato": "omologata",
+   "stato_testo": "gara omologata",
    "golden_set": false,
    "arbitro": true,
    "palestra": "pal-tendostruttura-comunale-san-potito-sannitico",
@@ -5464,8 +5464,8 @@
      25
     ]
    ],
-   "stato": "altro",
-   "stato_testo": "risultato ufficioso",
+   "stato": "omologata",
+   "stato_testo": "gara omologata",
    "golden_set": false,
    "arbitro": true,
    "palestra": "pal-palestra-sms-pascoli-gricignano-di-aversa",
@@ -5497,8 +5497,8 @@
      19
     ]
    ],
-   "stato": "altro",
-   "stato_testo": "risultato ufficioso",
+   "stato": "omologata",
+   "stato_testo": "gara omologata",
    "golden_set": false,
    "arbitro": true,
    "palestra": "pal-palestra-ic-mazzocchi-santa-maria-cv-santa-maria-capua-vetere-santa-maria-capua-vetere",
@@ -5571,8 +5571,8 @@
      25
     ]
    ],
-   "stato": "altro",
-   "stato_testo": "risultato ufficioso",
+   "stato": "omologata",
+   "stato_testo": "gara omologata",
    "golden_set": false,
    "arbitro": true,
    "palestra": "pal-palestra-ic-mazzocchi-santa-maria-cv-santa-maria-capua-vetere-santa-maria-capua-vetere",
@@ -5826,12 +5826,25 @@
    "casa": "ce-729-volley-san-marco",
    "ospite": "ce-5150-virtus-caserta",
    "set": [
-    null,
-    null
+    3,
+    0
    ],
-   "parziali": [],
-   "stato": "da_disputare",
-   "stato_testo": "da disputare Arbitro designato",
+   "parziali": [
+    [
+     25,
+     16
+    ],
+    [
+     25,
+     23
+    ],
+    [
+     25,
+     20
+    ]
+   ],
+   "stato": "altro",
+   "stato_testo": "risultato ufficioso",
    "golden_set": false,
    "arbitro": true,
    "palestra": "pal-palestra-sms-de-nicola-maddaloni",
@@ -5846,12 +5859,25 @@
    "casa": "ce-3333-pallavolo-casaluce",
    "ospite": "ce-3438-dreamvolley-san-cipriano",
    "set": [
-    null,
-    null
+    3,
+    0
    ],
-   "parziali": [],
-   "stato": "da_disputare",
-   "stato_testo": "da disputare Arbitro designato",
+   "parziali": [
+    [
+     25,
+     9
+    ],
+    [
+     25,
+     14
+    ],
+    [
+     25,
+     22
+    ]
+   ],
+   "stato": "altro",
+   "stato_testo": "risultato ufficioso",
    "golden_set": false,
    "arbitro": true,
    "palestra": "pal-palestra-sms-beethoven-casaluce",
@@ -5866,12 +5892,29 @@
    "casa": "ce-5361-ldi-alvignano",
    "ospite": "ce-4900-carbat-matese",
    "set": [
-    null,
-    null
+    3,
+    1
    ],
-   "parziali": [],
-   "stato": "da_disputare",
-   "stato_testo": "da disputare Arbitro designato",
+   "parziali": [
+    [
+     25,
+     10
+    ],
+    [
+     22,
+     25
+    ],
+    [
+     25,
+     20
+    ],
+    [
+     25,
+     17
+    ]
+   ],
+   "stato": "altro",
+   "stato_testo": "risultato ufficioso",
    "golden_set": false,
    "arbitro": true,
    "palestra": "pal-palestra-comunale-via-calvario-dragoni-dragoni",
@@ -5886,12 +5929,25 @@
    "casa": "ce-4079-alp-normanna",
    "ospite": "ce-5358-vcm",
    "set": [
-    null,
-    null
+    3,
+    0
    ],
-   "parziali": [],
-   "stato": "da_disputare",
-   "stato_testo": "da disputare Arbitro designato",
+   "parziali": [
+    [
+     25,
+     11
+    ],
+    [
+     25,
+     15
+    ],
+    [
+     25,
+     10
+    ]
+   ],
+   "stato": "altro",
+   "stato_testo": "risultato ufficioso",
    "golden_set": false,
    "arbitro": true,
    "palestra": "pal-palestra-ist-comprensivo-a-de-curtis-aversa",
@@ -5975,26 +6031,6 @@
    "golden_set": false,
    "arbitro": true,
    "palestra": "pal-palestra-se-matteotti-macerata-campania",
-   "url": null
-  },
-  {
-   "id": "ce-131675174",
-   "campionato": "ce-94300",
-   "numero": 638,
-   "giornata": 5,
-   "data": "2026-12-18T20:00:00+01:00",
-   "casa": "ce-3815-ktc-volley-san-cipriano",
-   "ospite": "ce-1342-normanni-veritas-aversa",
-   "set": [
-    null,
-    null
-   ],
-   "parziali": [],
-   "stato": "da_disputare",
-   "stato_testo": "da disputare Arbitro designato",
-   "golden_set": false,
-   "arbitro": true,
-   "palestra": "pal-palestra-ls-emilio-segre-san-cipriano-d-aversa",
    "url": null
   },
   {
@@ -6196,6 +6232,26 @@
    "arbitro": false,
    "palestra": "pal-palestra-comunale-pittoni-torre-annunziata",
    "url": "https://www.fipavcampania.it/mobile/risultati.asp?CampionatoId=92747&GaraId=131621128"
+  },
+  {
+   "id": "ce-131675174",
+   "campionato": "ce-94300",
+   "numero": 638,
+   "giornata": 5,
+   "data": "2026-12-21T20:00:00+01:00",
+   "casa": "ce-3815-ktc-volley-san-cipriano",
+   "ospite": "ce-1342-normanni-veritas-aversa",
+   "set": [
+    null,
+    null
+   ],
+   "parziali": [],
+   "stato": "da_disputare",
+   "stato_testo": "da disputare Arbitro designato",
+   "golden_set": false,
+   "arbitro": true,
+   "palestra": "pal-palestra-ls-emilio-segre-san-cipriano-d-aversa",
+   "url": null
   },
   {
    "id": "cr-131621124",
@@ -7358,26 +7414,6 @@
    "url": "https://www.fipavcampania.it/mobile/risultati.asp?CampionatoId=92747&GaraId=131621147"
   },
   {
-   "id": "ce-131687754",
-   "campionato": "ce-94865",
-   "numero": 793,
-   "giornata": 7,
-   "data": "2027-01-26T18:00:00+01:00",
-   "casa": "ce-5150-virtus-caserta",
-   "ospite": "ce-x-asd-pallavolo-2000",
-   "set": [
-    null,
-    null
-   ],
-   "parziali": [],
-   "stato": "da_disputare",
-   "stato_testo": "da disputare",
-   "golden_set": false,
-   "arbitro": false,
-   "palestra": "pal-palestra-ic-mazzocchi-santa-maria-cv-santa-maria-capua-vetere-santa-maria-capua-vetere",
-   "url": null
-  },
-  {
    "id": "ce-131675297",
    "campionato": "ce-94301",
    "numero": 659,
@@ -7565,6 +7601,26 @@
    "data": "2027-01-29T20:30:00+01:00",
    "casa": "ce-5150-virtus-caserta",
    "ospite": "ce-3812-virtus-aversa",
+   "set": [
+    null,
+    null
+   ],
+   "parziali": [],
+   "stato": "da_disputare",
+   "stato_testo": "da disputare",
+   "golden_set": false,
+   "arbitro": false,
+   "palestra": "pal-palestra-ic-mazzocchi-santa-maria-cv-santa-maria-capua-vetere-santa-maria-capua-vetere",
+   "url": null
+  },
+  {
+   "id": "ce-131687754",
+   "campionato": "ce-94865",
+   "numero": 793,
+   "giornata": 7,
+   "data": "2027-01-30T18:00:00+01:00",
+   "casa": "ce-5150-virtus-caserta",
+   "ospite": "ce-x-asd-pallavolo-2000",
    "set": [
     null,
     null
