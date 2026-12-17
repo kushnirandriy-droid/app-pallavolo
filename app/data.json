@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "aggiornato": "2026-12-17T15:39:01+01:00",
+ "aggiornato": "2026-12-17T20:23:21+01:00",
  "ultimo_giro_completo": "2026-12-17T15:39:01+01:00",
  "stagione": "2026/27",
  "societa_principale": {
@@ -582,6 +582,19 @@
    "classifica": [
     {
      "pos": 1,
+     "squadra": "ce-5150-virtus-caserta",
+     "punti": 9,
+     "g": 3,
+     "v": 3,
+     "p": 0,
+     "sf": 9,
+     "ss": 0,
+     "pf": 225,
+     "ps": 104,
+     "pen": 0
+    },
+    {
+     "pos": 2,
      "squadra": "ce-725-mc-automotive-succivo",
      "punti": 9,
      "g": 4,
@@ -591,19 +604,6 @@
      "ss": 3,
      "pf": 283,
      "ps": 218,
-     "pen": 0
-    },
-    {
-     "pos": 2,
-     "squadra": "ce-5150-virtus-caserta",
-     "punti": 6,
-     "g": 2,
-     "v": 2,
-     "p": 0,
-     "sf": 6,
-     "ss": 0,
-     "pf": 150,
-     "ps": 76,
      "pen": 0
     },
     {
@@ -623,13 +623,13 @@
      "pos": 4,
      "squadra": "ce-1429-volley-sessa",
      "punti": 3,
-     "g": 3,
+     "g": 4,
      "v": 1,
-     "p": 2,
+     "p": 3,
      "sf": 3,
-     "ss": 6,
-     "pf": 185,
-     "ps": 187,
+     "ss": 9,
+     "pf": 213,
+     "ps": 262,
      "pen": 0
     },
     {
@@ -5962,12 +5962,25 @@
    "casa": "ce-1429-volley-sessa",
    "ospite": "ce-5150-virtus-caserta",
    "set": [
-    null,
-    null
+    0,
+    3
    ],
-   "parziali": [],
-   "stato": "da_disputare",
-   "stato_testo": "da disputare Arbitro designato",
+   "parziali": [
+    [
+     10,
+     25
+    ],
+    [
+     10,
+     25
+    ],
+    [
+     8,
+     25
+    ]
+   ],
+   "stato": "altro",
+   "stato_testo": "risultato ufficioso",
    "golden_set": false,
    "arbitro": true,
    "palestra": "pal-palestra-sm-f-de-sanctis-sessa-a-sessa-aurunca",
