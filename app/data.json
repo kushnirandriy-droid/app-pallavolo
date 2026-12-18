@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "aggiornato": "2026-12-18T16:22:54+01:00",
+ "aggiornato": "2026-12-18T20:54:56+01:00",
  "ultimo_giro_completo": "2026-12-18T16:22:54+01:00",
  "stagione": "2026/27",
  "societa_principale": {
@@ -609,14 +609,14 @@
     {
      "pos": 3,
      "squadra": "ce-2624-amici-del-volley-macerata",
-     "punti": 3,
-     "g": 2,
-     "v": 1,
+     "punti": 6,
+     "g": 3,
+     "v": 2,
      "p": 1,
-     "sf": 3,
+     "sf": 6,
      "ss": 3,
-     "pf": 120,
-     "ps": 128,
+     "pf": 195,
+     "ps": 165,
      "pen": 0
     },
     {
@@ -636,13 +636,13 @@
      "pos": 5,
      "squadra": "ce-1855-volalto-s-nicola-l-s",
      "punti": 0,
-     "g": 3,
+     "g": 4,
      "v": 0,
-     "p": 3,
+     "p": 4,
      "sf": 0,
-     "ss": 9,
-     "pf": 96,
-     "ps": 225,
+     "ss": 12,
+     "pf": 133,
+     "ps": 300,
      "pen": 0
     }
    ],
@@ -814,14 +814,14 @@
     {
      "pos": 1,
      "squadra": "ce-3705-new-volley-san-potito",
-     "punti": 9,
-     "g": 3,
-     "v": 3,
+     "punti": 12,
+     "g": 4,
+     "v": 4,
      "p": 0,
-     "sf": 9,
-     "ss": 0,
-     "pf": 225,
-     "ps": 82,
+     "sf": 12,
+     "ss": 1,
+     "pf": 323,
+     "ps": 159,
      "pen": 0
     },
     {
@@ -841,13 +841,13 @@
      "pos": 3,
      "squadra": "ce-x-gladiatore-volley",
      "punti": 6,
-     "g": 3,
+     "g": 4,
      "v": 2,
-     "p": 1,
-     "sf": 7,
-     "ss": 3,
-     "pf": 233,
-     "ps": 182,
+     "p": 2,
+     "sf": 8,
+     "ss": 6,
+     "pf": 310,
+     "ps": 280,
      "pen": 0
     },
     {
@@ -1110,14 +1110,14 @@
     {
      "pos": 2,
      "squadra": "ce-5150-virtus-caserta",
-     "punti": 9,
-     "g": 4,
-     "v": 3,
+     "punti": 12,
+     "g": 5,
+     "v": 4,
      "p": 1,
-     "sf": 9,
+     "sf": 12,
      "ss": 3,
-     "pf": 280,
-     "ps": 145,
+     "pf": 355,
+     "ps": 176,
      "pen": 0
     },
     {
@@ -1137,13 +1137,13 @@
      "pos": 4,
      "squadra": "ce-3438-dreamvolley-san-cipriano",
      "punti": 0,
-     "g": 4,
+     "g": 5,
      "v": 0,
-     "p": 4,
+     "p": 5,
      "sf": 1,
-     "ss": 12,
-     "pf": 170,
-     "ps": 329,
+     "ss": 15,
+     "pf": 201,
+     "ps": 404,
      "pen": 0
     }
    ],
@@ -5995,12 +5995,29 @@
    "casa": "ce-x-gladiatore-volley",
    "ospite": "ce-3705-new-volley-san-potito",
    "set": [
-    null,
-    null
+    1,
+    3
    ],
-   "parziali": [],
-   "stato": "da_disputare",
-   "stato_testo": "da disputare Arbitro designato",
+   "parziali": [
+    [
+     17,
+     25
+    ],
+    [
+     25,
+     23
+    ],
+    [
+     22,
+     25
+    ],
+    [
+     13,
+     25
+    ]
+   ],
+   "stato": "altro",
+   "stato_testo": "risultato ufficioso",
    "golden_set": false,
    "arbitro": true,
    "palestra": "pal-palestra-ls-garofano-capua",
@@ -6015,12 +6032,25 @@
    "casa": "ce-5150-virtus-caserta",
    "ospite": "ce-3438-dreamvolley-san-cipriano",
    "set": [
-    null,
-    null
+    3,
+    0
    ],
-   "parziali": [],
-   "stato": "da_disputare",
-   "stato_testo": "da disputare Arbitro designato",
+   "parziali": [
+    [
+     25,
+     5
+    ],
+    [
+     25,
+     11
+    ],
+    [
+     25,
+     15
+    ]
+   ],
+   "stato": "altro",
+   "stato_testo": "risultato ufficioso",
    "golden_set": false,
    "arbitro": true,
    "palestra": "pal-palestra-ic-mazzocchi-santa-maria-cv-santa-maria-capua-vetere-santa-maria-capua-vetere",
@@ -6035,12 +6065,25 @@
    "casa": "ce-2624-amici-del-volley-macerata",
    "ospite": "ce-1855-volalto-s-nicola-l-s",
    "set": [
-    null,
-    null
+    3,
+    0
    ],
-   "parziali": [],
-   "stato": "da_disputare",
-   "stato_testo": "da disputare Arbitro designato",
+   "parziali": [
+    [
+     25,
+     11
+    ],
+    [
+     25,
+     10
+    ],
+    [
+     25,
+     16
+    ]
+   ],
+   "stato": "altro",
+   "stato_testo": "risultato ufficioso",
    "golden_set": false,
    "arbitro": true,
    "palestra": "pal-palestra-se-matteotti-macerata-campania",
