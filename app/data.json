@@ -1,7 +1,7 @@
 {
  "versione": 1,
- "aggiornato": "2026-12-18T09:34:43+01:00",
- "ultimo_giro_completo": "2026-12-18T09:34:43+01:00",
+ "aggiornato": "2026-12-18T16:22:54+01:00",
+ "ultimo_giro_completo": "2026-12-18T16:22:54+01:00",
  "stagione": "2026/27",
  "societa_principale": {
   "nome": "VIRTUS CASERTA",
@@ -6071,7 +6071,7 @@
    "campionato": "ce-94865",
    "numero": 778,
    "giornata": 2,
-   "data": "2026-12-19T18:00:00+01:00",
+   "data": "2026-12-19T17:30:00+01:00",
    "casa": "ce-5150-virtus-caserta",
    "ospite": "ce-x-asd-pallavolo-2000",
    "set": [
@@ -6103,7 +6103,7 @@
    "stato_testo": "da disputare Arbitro designato",
    "golden_set": false,
    "arbitro": true,
-   "palestra": "pal-palestra-isis-a-manzoni-caserta",
+   "palestra": "pal-palestra-ic-mazzocchi-santa-maria-cv-santa-maria-capua-vetere-santa-maria-capua-vetere",
    "url": null
   },
   {
