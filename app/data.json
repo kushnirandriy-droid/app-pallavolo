@@ -1,7 +1,7 @@
 {
  "versione": 1,
- "aggiornato": "2026-12-18T20:54:56+01:00",
- "ultimo_giro_completo": "2026-12-18T16:22:54+01:00",
+ "aggiornato": "2026-12-19T00:35:59+01:00",
+ "ultimo_giro_completo": "2026-12-19T00:35:59+01:00",
  "stagione": "2026/27",
  "societa_principale": {
   "nome": "VIRTUS CASERTA",
@@ -325,19 +325,32 @@
     },
     {
      "pos": 4,
-     "squadra": "ce-x-volaltoic-pallavolo2000-b",
+     "squadra": "ce-2970-hidros",
      "punti": 4,
      "g": 3,
      "v": 1,
      "p": 2,
      "sf": 5,
      "ss": 6,
-     "pf": 235,
-     "ps": 219,
+     "pf": 204,
+     "ps": 236,
      "pen": 0
     },
     {
      "pos": 5,
+     "squadra": "ce-x-volaltoic-pallavolo2000-b",
+     "punti": 4,
+     "g": 4,
+     "v": 1,
+     "p": 3,
+     "sf": 5,
+     "ss": 9,
+     "pf": 287,
+     "ps": 294,
+     "pen": 0
+    },
+    {
+     "pos": 6,
      "squadra": "ce-5358-vcm",
      "punti": 3,
      "g": 1,
@@ -347,19 +360,6 @@
      "ss": 0,
      "pf": 75,
      "ps": 9,
-     "pen": 0
-    },
-    {
-     "pos": 6,
-     "squadra": "ce-2970-hidros",
-     "punti": 1,
-     "g": 2,
-     "v": 0,
-     "p": 2,
-     "sf": 2,
-     "ss": 6,
-     "pf": 129,
-     "ps": 184,
      "pen": 0
     },
     {
@@ -441,19 +441,32 @@
     },
     {
      "pos": 5,
-     "squadra": "ce-4900-carbat-matese",
-     "punti": 2,
-     "g": 3,
+     "squadra": "ce-1589-volleytime-casagiove",
+     "punti": 3,
+     "g": 4,
      "v": 1,
-     "p": 2,
+     "p": 3,
      "sf": 3,
-     "ss": 8,
-     "pf": 178,
-     "ps": 251,
+     "ss": 9,
+     "pf": 206,
+     "ps": 270,
      "pen": 0
     },
     {
      "pos": 6,
+     "squadra": "ce-4900-carbat-matese",
+     "punti": 2,
+     "g": 4,
+     "v": 1,
+     "p": 3,
+     "sf": 3,
+     "ss": 11,
+     "pf": 223,
+     "ps": 326,
+     "pen": 0
+    },
+    {
+     "pos": 7,
      "squadra": "ce-5150-virtus-caserta-academy",
      "punti": 1,
      "g": 2,
@@ -463,19 +476,6 @@
      "ss": 6,
      "pf": 130,
      "ps": 185,
-     "pen": 0
-    },
-    {
-     "pos": 7,
-     "squadra": "ce-1589-volleytime-casagiove",
-     "punti": 0,
-     "g": 3,
-     "v": 0,
-     "p": 3,
-     "sf": 0,
-     "ss": 9,
-     "pf": 131,
-     "ps": 225,
      "pen": 0
     }
    ],
@@ -1161,14 +1161,14 @@
     {
      "pos": 1,
      "squadra": "ce-2970-hidros",
-     "punti": 9,
-     "g": 3,
-     "v": 3,
+     "punti": 12,
+     "g": 4,
+     "v": 4,
      "p": 0,
-     "sf": 9,
+     "sf": 12,
      "ss": 1,
-     "pf": 249,
-     "ps": 179,
+     "pf": 324,
+     "ps": 212,
      "pen": 0
     },
     {
@@ -1201,13 +1201,13 @@
      "pos": 4,
      "squadra": "ce-5150-virtus-caserta-academy",
      "punti": 0,
-     "g": 4,
+     "g": 5,
      "v": 0,
-     "p": 4,
+     "p": 5,
      "sf": 1,
-     "ss": 12,
-     "pf": 174,
-     "ps": 318,
+     "ss": 15,
+     "pf": 207,
+     "ps": 393,
      "pen": 0
     }
    ],
@@ -6098,12 +6098,25 @@
    "casa": "ce-5150-virtus-caserta-academy",
    "ospite": "ce-2970-hidros",
    "set": [
-    null,
-    null
+    0,
+    3
    ],
-   "parziali": [],
-   "stato": "da_disputare",
-   "stato_testo": "da disputare Arbitro designato",
+   "parziali": [
+    [
+     14,
+     25
+    ],
+    [
+     9,
+     25
+    ],
+    [
+     10,
+     25
+    ]
+   ],
+   "stato": "altro",
+   "stato_testo": "risultato ufficioso",
    "golden_set": false,
    "arbitro": true,
    "palestra": "pal-palestra-ic-mazzocchi-santa-maria-cv-santa-maria-capua-vetere-santa-maria-capua-vetere",
