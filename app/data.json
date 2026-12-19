@@ -1,7 +1,7 @@
 {
  "versione": 1,
- "aggiornato": "2026-12-19T09:39:33+01:00",
- "ultimo_giro_completo": "2026-12-19T09:39:33+01:00",
+ "aggiornato": "2026-12-19T15:42:37+01:00",
+ "ultimo_giro_completo": "2026-12-19T15:42:37+01:00",
  "stagione": "2026/27",
  "societa_principale": {
   "nome": "VIRTUS CASERTA",
@@ -6183,26 +6183,6 @@
    "url": null
   },
   {
-   "id": "ce-131675430",
-   "campionato": "ce-94304",
-   "numero": 702,
-   "giornata": 5,
-   "data": "2026-12-20T11:30:00+01:00",
-   "casa": "ce-5150-virtus-caserta",
-   "ospite": "ce-729-volley-san-marco",
-   "set": [
-    null,
-    null
-   ],
-   "parziali": [],
-   "stato": "da_disputare",
-   "stato_testo": "da disputare Arbitro designato",
-   "golden_set": false,
-   "arbitro": true,
-   "palestra": "pal-palestra-isis-a-manzoni-caserta",
-   "url": null
-  },
-  {
    "id": "cr-131621127",
    "campionato": "cr-92747",
    "numero": 1061,
@@ -6376,9 +6356,9 @@
    ],
    "parziali": [],
    "stato": "da_disputare",
-   "stato_testo": "da disputare",
+   "stato_testo": "da disputare Arbitro designato",
    "golden_set": false,
-   "arbitro": false,
+   "arbitro": true,
    "palestra": "pal-palestra-ist-comprensivo-statale-g-pascoli-aversa",
    "url": null
   },
@@ -6501,6 +6481,26 @@
    "arbitro": false,
    "palestra": "pal-palasport-walter-morelli-vairano-scalo-vairano-patenora",
    "url": "https://www.fipavcampania.it/mobile/risultati.asp?CampionatoId=92747&GaraId=131621129"
+  },
+  {
+   "id": "ce-131675430",
+   "campionato": "ce-94304",
+   "numero": 702,
+   "giornata": 5,
+   "data": "2027-01-09T17:30:00+01:00",
+   "casa": "ce-5150-virtus-caserta",
+   "ospite": "ce-729-volley-san-marco",
+   "set": [
+    null,
+    null
+   ],
+   "parziali": [],
+   "stato": "da_disputare",
+   "stato_testo": "da disputare",
+   "golden_set": false,
+   "arbitro": false,
+   "palestra": "pal-palestra-isis-a-manzoni-caserta",
+   "url": null
   },
   {
    "id": "ce-131674339",
