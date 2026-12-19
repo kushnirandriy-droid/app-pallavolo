@@ -1,7 +1,7 @@
 {
  "versione": 1,
- "aggiornato": "2026-12-19T19:53:29+01:00",
- "ultimo_giro_completo": "2026-12-19T15:42:37+01:00",
+ "aggiornato": "2026-12-19T23:01:07+01:00",
+ "ultimo_giro_completo": "2026-12-19T23:01:07+01:00",
  "stagione": "2026/27",
  "societa_principale": {
   "nome": "VIRTUS CASERTA",
@@ -236,27 +236,27 @@
     {
      "pos": 4,
      "squadra": "ce-3333-pallavolo-casaluce",
-     "punti": 4,
-     "g": 5,
-     "v": 1,
+     "punti": 7,
+     "g": 6,
+     "v": 2,
      "p": 4,
-     "sf": 6,
+     "sf": 9,
      "ss": 12,
-     "pf": 346,
-     "ps": 386,
+     "pf": 421,
+     "ps": 453,
      "pen": 0
     },
     {
      "pos": 5,
      "squadra": "ce-5150-virtus-caserta",
      "punti": 3,
-     "g": 4,
+     "g": 5,
      "v": 1,
-     "p": 3,
+     "p": 4,
      "sf": 4,
-     "ss": 9,
-     "pf": 243,
-     "ps": 305,
+     "ss": 12,
+     "pf": 310,
+     "ps": 380,
      "pen": 0
     },
     {
@@ -6164,12 +6164,25 @@
    "casa": "ce-5150-virtus-caserta",
    "ospite": "ce-3333-pallavolo-casaluce",
    "set": [
-    null,
-    null
+    0,
+    3
    ],
-   "parziali": [],
-   "stato": "da_disputare",
-   "stato_testo": "da disputare Arbitro designato",
+   "parziali": [
+    [
+     21,
+     25
+    ],
+    [
+     23,
+     25
+    ],
+    [
+     23,
+     25
+    ]
+   ],
+   "stato": "altro",
+   "stato_testo": "risultato ufficioso",
    "golden_set": false,
    "arbitro": true,
    "palestra": "pal-palestra-ic-mazzocchi-santa-maria-cv-santa-maria-capua-vetere-santa-maria-capua-vetere",
