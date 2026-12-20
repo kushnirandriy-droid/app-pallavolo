@@ -2042,16 +2042,29 @@
   }
  },
  "cr-131621122": {
-  "letto": "2026-12-20T13:44:00+01:00",
+  "letto": "2026-12-20T21:47:43+01:00",
   "set": [
-   null,
-   null
+   0,
+   3
   ],
   "dati": {
    "numero": 1056,
    "giornata": 10,
    "data": "2026-12-20T18:00:00+01:00",
-   "parziali": [],
+   "parziali": [
+    [
+     14,
+     25
+    ],
+    [
+     14,
+     25
+    ],
+    [
+     15,
+     25
+    ]
+   ],
    "palestra": {
     "nome": "PALESTRA SE EINAUDI",
     "citta": "SAN NICOLA LA STRADA",
@@ -2086,16 +2099,37 @@
   }
  },
  "cr-131621125": {
-  "letto": "2026-12-20T18:30:38+01:00",
+  "letto": "2026-12-20T21:47:43+01:00",
   "set": [
-   null,
-   null
+   2,
+   3
   ],
   "dati": {
    "numero": 1059,
    "giornata": 10,
    "data": "2026-12-20T17:45:00+01:00",
-   "parziali": [],
+   "parziali": [
+    [
+     13,
+     25
+    ],
+    [
+     23,
+     25
+    ],
+    [
+     25,
+     19
+    ],
+    [
+     25,
+     18
+    ],
+    [
+     8,
+     15
+    ]
+   ],
    "palestra": {
     "nome": "PALESTRA ITCG V.BACHELET",
     "citta": "SANTA MARIA A VICO",
@@ -2108,16 +2142,37 @@
   }
  },
  "cr-131621126": {
-  "letto": "2026-12-20T13:44:00+01:00",
+  "letto": "2026-12-20T21:47:43+01:00",
   "set": [
-   null,
-   null
+   3,
+   2
   ],
   "dati": {
    "numero": 1060,
    "giornata": 10,
    "data": "2026-12-20T18:00:00+01:00",
-   "parziali": [],
+   "parziali": [
+    [
+     23,
+     25
+    ],
+    [
+     17,
+     25
+    ],
+    [
+     25,
+     21
+    ],
+    [
+     25,
+     23
+    ],
+    [
+     15,
+     10
+    ]
+   ],
    "palestra": {
     "nome": "PALAMATESE",
     "citta": "PIEDIMONTE MATESE",
@@ -2130,16 +2185,29 @@
   }
  },
  "cr-131621127": {
-  "letto": "2026-12-20T18:30:38+01:00",
+  "letto": "2026-12-20T21:47:43+01:00",
   "set": [
-   null,
-   null
+   3,
+   0
   ],
   "dati": {
    "numero": 1061,
    "giornata": 10,
    "data": "2026-12-20T17:30:00+01:00",
-   "parziali": [],
+   "parziali": [
+    [
+     25,
+     14
+    ],
+    [
+     26,
+     24
+    ],
+    [
+     25,
+     13
+    ]
+   ],
    "palestra": {
     "nome": "PALAZZETTO DELLO SPORT",
     "citta": "TELESE TERME",
@@ -2152,16 +2220,29 @@
   }
  },
  "cr-131621128": {
-  "letto": "2026-12-20T13:44:00+01:00",
+  "letto": "2026-12-20T21:47:43+01:00",
   "set": [
-   null,
-   null
+   3,
+   0
   ],
   "dati": {
    "numero": 1062,
    "giornata": 10,
    "data": "2026-12-20T18:00:00+01:00",
-   "parziali": [],
+   "parziali": [
+    [
+     25,
+     18
+    ],
+    [
+     25,
+     16
+    ],
+    [
+     25,
+     10
+    ]
+   ],
    "palestra": {
     "nome": "PALESTRA COMUNALE PITTONI",
     "citta": "TORRE ANNUNZIATA",
