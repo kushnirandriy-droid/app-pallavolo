@@ -1,7 +1,7 @@
 {
  "versione": 1,
- "aggiornato": "2026-12-21T15:56:35+01:00",
- "ultimo_giro_completo": "2026-12-21T15:56:35+01:00",
+ "aggiornato": "2026-12-21T23:30:51+01:00",
+ "ultimo_giro_completo": "2026-12-21T23:30:51+01:00",
  "stagione": "2026/27",
  "societa_principale": {
   "nome": "VIRTUS CASERTA",
@@ -41,6 +41,19 @@
     },
     {
      "pos": 3,
+     "squadra": "cr-vesuvio-volley",
+     "punti": 20,
+     "g": 9,
+     "v": 6,
+     "p": 3,
+     "sf": 22,
+     "ss": 13,
+     "pf": 803,
+     "ps": 667,
+     "pen": 0
+    },
+    {
+     "pos": 4,
      "squadra": "cr-virtus-caserta",
      "punti": 19,
      "g": 9,
@@ -53,7 +66,7 @@
      "pen": 0
     },
     {
-     "pos": 4,
+     "pos": 5,
      "squadra": "cr-academy-volley-fiamma",
      "punti": 17,
      "g": 9,
@@ -66,29 +79,16 @@
      "pen": 0
     },
     {
-     "pos": 5,
+     "pos": 6,
      "squadra": "cr-elisa-volley-pomigliano",
      "punti": 17,
-     "g": 9,
+     "g": 10,
      "v": 5,
-     "p": 4,
+     "p": 5,
      "sf": 21,
-     "ss": 14,
-     "pf": 797,
-     "ps": 709,
-     "pen": 0
-    },
-    {
-     "pos": 6,
-     "squadra": "cr-vesuvio-volley",
-     "punti": 17,
-     "g": 8,
-     "v": 5,
-     "p": 3,
-     "sf": 19,
-     "ss": 13,
-     "pf": 728,
-     "ps": 621,
+     "ss": 17,
+     "pf": 843,
+     "ps": 784,
      "pen": 0
     },
     {
@@ -672,6 +672,19 @@
     },
     {
      "pos": 2,
+     "squadra": "ce-1342-normanni-veritas-aversa",
+     "punti": 6,
+     "g": 3,
+     "v": 2,
+     "p": 1,
+     "sf": 6,
+     "ss": 4,
+     "pf": 213,
+     "ps": 215,
+     "pen": 0
+    },
+    {
+     "pos": 3,
      "squadra": "ce-3333-pallavolo-casaluce",
      "punti": 5,
      "g": 3,
@@ -684,29 +697,16 @@
      "pen": 0
     },
     {
-     "pos": 3,
+     "pos": 4,
      "squadra": "ce-3815-ktc-volley-san-cipriano",
      "punti": 4,
-     "g": 3,
+     "g": 4,
      "v": 1,
-     "p": 2,
-     "sf": 5,
-     "ss": 7,
-     "pf": 233,
-     "ps": 275,
-     "pen": 0
-    },
-    {
-     "pos": 4,
-     "squadra": "ce-1342-normanni-veritas-aversa",
-     "punti": 3,
-     "g": 2,
-     "v": 1,
-     "p": 1,
-     "sf": 3,
-     "ss": 3,
-     "pf": 116,
-     "ps": 130,
+     "p": 3,
+     "sf": 6,
+     "ss": 10,
+     "pf": 318,
+     "ps": 372,
      "pen": 0
     },
     {
@@ -903,6 +903,19 @@
     },
     {
      "pos": 2,
+     "squadra": "ce-3812-virtus-aversa",
+     "punti": 11,
+     "g": 4,
+     "v": 4,
+     "p": 0,
+     "sf": 12,
+     "ss": 2,
+     "pf": 333,
+     "ps": 196,
+     "pen": 0
+    },
+    {
+     "pos": 3,
      "squadra": "ce-5467-aquila-volley-marcianise",
      "punti": 10,
      "g": 5,
@@ -915,7 +928,7 @@
      "pen": 0
     },
     {
-     "pos": 3,
+     "pos": 4,
      "squadra": "ce-5150-virtus-caserta",
      "punti": 9,
      "g": 5,
@@ -928,29 +941,16 @@
      "pen": 0
     },
     {
-     "pos": 4,
-     "squadra": "ce-3812-virtus-aversa",
-     "punti": 8,
-     "g": 3,
-     "v": 3,
-     "p": 0,
-     "sf": 9,
-     "ss": 2,
-     "pf": 258,
-     "ps": 148,
-     "pen": 0
-    },
-    {
      "pos": 5,
      "squadra": "ce-5358-vcm",
      "punti": 5,
-     "g": 4,
+     "g": 5,
      "v": 1,
-     "p": 3,
+     "p": 4,
      "sf": 7,
-     "ss": 9,
-     "pf": 301,
-     "ps": 337,
+     "ss": 12,
+     "pf": 349,
+     "ps": 412,
      "pen": 0
     },
     {
@@ -1019,6 +1019,19 @@
     },
     {
      "pos": 2,
+     "squadra": "ce-x-pallavolo-calvi-risorta",
+     "punti": 11,
+     "g": 5,
+     "v": 3,
+     "p": 2,
+     "sf": 13,
+     "ss": 7,
+     "pf": 456,
+     "ps": 400,
+     "pen": 0
+    },
+    {
+     "pos": 3,
      "squadra": "ce-729-volley-san-marco",
      "punti": 8,
      "g": 5,
@@ -1028,19 +1041,6 @@
      "ss": 8,
      "pf": 382,
      "ps": 371,
-     "pen": 0
-    },
-    {
-     "pos": 3,
-     "squadra": "ce-x-pallavolo-calvi-risorta",
-     "punti": 8,
-     "g": 4,
-     "v": 2,
-     "p": 2,
-     "sf": 10,
-     "ss": 6,
-     "pf": 361,
-     "ps": 324,
      "pen": 0
     },
     {
@@ -1073,13 +1073,13 @@
      "pos": 6,
      "squadra": "ce-731-folgore-vairano",
      "punti": 3,
-     "g": 3,
+     "g": 4,
      "v": 1,
-     "p": 2,
-     "sf": 4,
-     "ss": 7,
-     "pf": 228,
-     "ps": 254,
+     "p": 3,
+     "sf": 5,
+     "ss": 10,
+     "pf": 304,
+     "ps": 349,
      "pen": 0
     }
    ],
@@ -1097,14 +1097,14 @@
     {
      "pos": 1,
      "squadra": "ce-1589-volleytime-casagiove",
-     "punti": 12,
-     "g": 4,
-     "v": 4,
+     "punti": 15,
+     "g": 5,
+     "v": 5,
      "p": 0,
-     "sf": 12,
+     "sf": 15,
      "ss": 0,
-     "pf": 300,
-     "ps": 115,
+     "pf": 375,
+     "ps": 132,
      "pen": 0
     },
     {
@@ -1124,13 +1124,13 @@
      "pos": 3,
      "squadra": "ce-5773-fmf-volalto-snc",
      "punti": 3,
-     "g": 4,
+     "g": 5,
      "v": 1,
-     "p": 3,
+     "p": 4,
      "sf": 3,
-     "ss": 10,
-     "pf": 160,
-     "ps": 321,
+     "ss": 13,
+     "pf": 177,
+     "ps": 396,
      "pen": 0
     },
     {
@@ -1162,26 +1162,26 @@
      "pos": 1,
      "squadra": "ce-2970-hidros",
      "punti": 12,
-     "g": 4,
+     "g": 5,
      "v": 4,
-     "p": 0,
-     "sf": 12,
-     "ss": 1,
-     "pf": 324,
-     "ps": 212,
+     "p": 1,
+     "sf": 13,
+     "ss": 4,
+     "pf": 406,
+     "ps": 310,
      "pen": 0
     },
     {
      "pos": 2,
      "squadra": "ce-4079-alpnormanna-aversa",
-     "punti": 8,
-     "g": 5,
-     "v": 3,
+     "punti": 11,
+     "g": 6,
+     "v": 4,
      "p": 2,
-     "sf": 9,
-     "ss": 9,
-     "pf": 380,
-     "ps": 345,
+     "sf": 12,
+     "ss": 10,
+     "pf": 478,
+     "ps": 427,
      "pen": 0
     },
     {
@@ -1957,6 +1957,15 @@
    "lat": 41.354753,
    "lon": 14.370451,
    "maps": "https://www.google.com/maps/search/?api=1&query=TENDOSTRUTTURA+MATESE+-+PIEDIMONTE+MATESE+VIA+BADEN-POWELL+PIEDIMONTE+MATESE+CE"
+  },
+  "pal-tensostruttura-tenda-di-abramo-caserta-caserta": {
+   "nome": "Tensostruttura \"Tenda di Abramo\"",
+   "citta": "Caserta CASERTA",
+   "prov": "CE",
+   "via": "Largo Don Puglisi (via Paolo Borsellino, 4)",
+   "lat": null,
+   "lon": null,
+   "maps": "https://www.google.com/maps/search/?api=1&query=Tensostruttura+%22Tenda+di+Abramo%22+Largo+Don+Puglisi+%28via+Paolo+Borsellino%2C+4%29+Caserta+CASERTA+CE"
   }
  },
  "gare": [
@@ -6398,12 +6407,29 @@
    "casa": "ce-3815-ktc-volley-san-cipriano",
    "ospite": "ce-1342-normanni-veritas-aversa",
    "set": [
-    null,
-    null
+    1,
+    3
    ],
-   "parziali": [],
-   "stato": "da_disputare",
-   "stato_testo": "da disputare Arbitro designato",
+   "parziali": [
+    [
+     25,
+     22
+    ],
+    [
+     22,
+     25
+    ],
+    [
+     21,
+     25
+    ],
+    [
+     17,
+     25
+    ]
+   ],
+   "stato": "altro",
+   "stato_testo": "risultato ufficioso",
    "golden_set": false,
    "arbitro": true,
    "palestra": "pal-palestra-ls-emilio-segre-san-cipriano-d-aversa",
@@ -6418,12 +6444,25 @@
    "casa": "cr-vesuvio-volley",
    "ospite": "cr-elisa-volley-pomigliano",
    "set": [
-    null,
-    null
+    3,
+    0
    ],
-   "parziali": [],
-   "stato": "da_disputare",
-   "stato_testo": "da disputare",
+   "parziali": [
+    [
+     25,
+     19
+    ],
+    [
+     25,
+     10
+    ],
+    [
+     25,
+     17
+    ]
+   ],
+   "stato": "disputata",
+   "stato_testo": "disputata",
    "golden_set": false,
    "arbitro": false,
    "palestra": "pal-palestra-liceo-s-s-filippo-brunelleschi-afragola",
@@ -6443,9 +6482,9 @@
    ],
    "parziali": [],
    "stato": "da_disputare",
-   "stato_testo": "da disputare Arbitro designato",
+   "stato_testo": "da disputare",
    "golden_set": false,
-   "arbitro": true,
+   "arbitro": false,
    "palestra": "pal-palestra-ist-comprensivo-statale-g-pascoli-aversa",
    "url": null
   },
@@ -6463,9 +6502,9 @@
    ],
    "parziali": [],
    "stato": "da_disputare",
-   "stato_testo": "da disputare Arbitro designato",
+   "stato_testo": "da disputare",
    "golden_set": false,
-   "arbitro": true,
+   "arbitro": false,
    "palestra": "pal-palestra-sms-pascoli-casagiove",
    "url": null
   },
@@ -7710,6 +7749,26 @@
    "url": null
   },
   {
+   "id": "ce-131687754",
+   "campionato": "ce-94865",
+   "numero": 793,
+   "giornata": 7,
+   "data": "2027-01-28T18:30:00+01:00",
+   "casa": "ce-x-asd-pallavolo-2000",
+   "ospite": "ce-5150-virtus-caserta",
+   "set": [
+    null,
+    null
+   ],
+   "parziali": [],
+   "stato": "da_disputare",
+   "stato_testo": "da disputare",
+   "golden_set": false,
+   "arbitro": false,
+   "palestra": "pal-tensostruttura-tenda-di-abramo-caserta-caserta",
+   "url": null
+  },
+  {
    "id": "ce-131675323",
    "campionato": "ce-94302",
    "numero": 685,
@@ -7777,26 +7836,6 @@
    "data": "2027-01-29T20:30:00+01:00",
    "casa": "ce-5150-virtus-caserta",
    "ospite": "ce-3812-virtus-aversa",
-   "set": [
-    null,
-    null
-   ],
-   "parziali": [],
-   "stato": "da_disputare",
-   "stato_testo": "da disputare",
-   "golden_set": false,
-   "arbitro": false,
-   "palestra": "pal-palestra-ic-mazzocchi-santa-maria-cv-santa-maria-capua-vetere-santa-maria-capua-vetere",
-   "url": null
-  },
-  {
-   "id": "ce-131687754",
-   "campionato": "ce-94865",
-   "numero": 793,
-   "giornata": 7,
-   "data": "2027-01-30T18:00:00+01:00",
-   "casa": "ce-5150-virtus-caserta",
-   "ospite": "ce-x-asd-pallavolo-2000",
    "set": [
     null,
     null

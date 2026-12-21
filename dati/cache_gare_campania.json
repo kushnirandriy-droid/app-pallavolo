@@ -2077,16 +2077,29 @@
   }
  },
  "cr-131621124": {
-  "letto": "2026-12-21T15:56:59+01:00",
+  "letto": "2026-12-21T23:31:15+01:00",
   "set": [
-   null,
-   null
+   3,
+   0
   ],
   "dati": {
    "numero": 1058,
    "giornata": 10,
    "data": "2026-12-21T21:00:00+01:00",
-   "parziali": [],
+   "parziali": [
+    [
+     25,
+     19
+    ],
+    [
+     25,
+     10
+    ],
+    [
+     25,
+     17
+    ]
+   ],
    "palestra": {
     "nome": "PALESTRA LICEO S.S. FILIPPO BRUNELLESCHI",
     "citta": "AFRAGOLA",
