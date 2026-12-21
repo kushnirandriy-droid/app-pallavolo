@@ -1,7 +1,7 @@
 {
  "versione": 1,
- "aggiornato": "2026-12-21T06:59:09+01:00",
- "ultimo_giro_completo": "2026-12-21T06:59:09+01:00",
+ "aggiornato": "2026-12-21T15:56:35+01:00",
+ "ultimo_giro_completo": "2026-12-21T15:56:35+01:00",
  "stagione": "2026/27",
  "societa_principale": {
   "nome": "VIRTUS CASERTA",
@@ -6430,26 +6430,6 @@
    "url": "https://www.fipavcampania.it/mobile/risultati.asp?CampionatoId=92747&GaraId=131621124"
   },
   {
-   "id": "ce-131687652",
-   "campionato": "ce-94865",
-   "numero": 783,
-   "giornata": 4,
-   "data": "2026-12-22T18:00:00+01:00",
-   "casa": "ce-5358-volley-club-maddaloni",
-   "ospite": "ce-5150-virtus-caserta",
-   "set": [
-    null,
-    null
-   ],
-   "parziali": [],
-   "stato": "da_disputare",
-   "stato_testo": "da disputare Arbitro designato",
-   "golden_set": false,
-   "arbitro": true,
-   "palestra": "pal-palestra-sms-a-moro-maddaloni",
-   "url": null
-  },
-  {
    "id": "ce-131674634",
    "campionato": "ce-94223",
    "numero": 423,
@@ -6487,26 +6467,6 @@
    "golden_set": false,
    "arbitro": true,
    "palestra": "pal-palestra-sms-pascoli-casagiove",
-   "url": null
-  },
-  {
-   "id": "ce-131675112",
-   "campionato": "ce-94233",
-   "numero": 606,
-   "giornata": 3,
-   "data": "2026-12-23T19:00:00+01:00",
-   "casa": "ce-5150-virtus-caserta",
-   "ospite": "ce-2624-amici-del-volley-macerata",
-   "set": [
-    null,
-    null
-   ],
-   "parziali": [],
-   "stato": "da_disputare",
-   "stato_testo": "da disputare Arbitro designato",
-   "golden_set": false,
-   "arbitro": true,
-   "palestra": "pal-palestra-ic-mazzocchi-santa-maria-cv-santa-maria-capua-vetere-santa-maria-capua-vetere",
    "url": null
   },
   {
@@ -6550,6 +6510,26 @@
    "url": null
   },
   {
+   "id": "ce-131675112",
+   "campionato": "ce-94233",
+   "numero": 606,
+   "giornata": 3,
+   "data": "2027-01-08T18:45:00+01:00",
+   "casa": "ce-5150-virtus-caserta",
+   "ospite": "ce-2624-amici-del-volley-macerata",
+   "set": [
+    null,
+    null
+   ],
+   "parziali": [],
+   "stato": "da_disputare",
+   "stato_testo": "da disputare Arbitro designato",
+   "golden_set": false,
+   "arbitro": true,
+   "palestra": "pal-palestra-ic-mazzocchi-santa-maria-cv-santa-maria-capua-vetere-santa-maria-capua-vetere",
+   "url": null
+  },
+  {
    "id": "ce-131674505",
    "campionato": "ce-94396",
    "numero": 308,
@@ -6590,6 +6570,26 @@
    "url": "https://www.fipavcampania.it/mobile/risultati.asp?CampionatoId=92747&GaraId=131621129"
   },
   {
+   "id": "ce-131687652",
+   "campionato": "ce-94865",
+   "numero": 783,
+   "giornata": 4,
+   "data": "2027-01-09T17:00:00+01:00",
+   "casa": "ce-5358-volley-club-maddaloni",
+   "ospite": "ce-5150-virtus-caserta",
+   "set": [
+    null,
+    null
+   ],
+   "parziali": [],
+   "stato": "da_disputare",
+   "stato_testo": "da disputare Arbitro designato",
+   "golden_set": false,
+   "arbitro": true,
+   "palestra": "pal-palestra-sms-a-moro-maddaloni",
+   "url": null
+  },
+  {
    "id": "ce-131675430",
    "campionato": "ce-94304",
    "numero": 702,
@@ -6603,9 +6603,9 @@
    ],
    "parziali": [],
    "stato": "da_disputare",
-   "stato_testo": "da disputare",
+   "stato_testo": "da disputare Arbitro designato",
    "golden_set": false,
-   "arbitro": false,
+   "arbitro": true,
    "palestra": "pal-palestra-isis-a-manzoni-caserta",
    "url": null
   },
